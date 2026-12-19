@@ -1,0 +1,2375 @@
+{
+  "summary": {
+    "accounts": 20,
+    "dossiers": 18,
+    "campaign_candidates": 15,
+    "campaigns_generated": 15,
+    "campaigns_valid": 15,
+    "campaigns_repair": 0,
+    "sales_assets": 240,
+    "priority_accounts": 8,
+    "verified_buyers": 0,
+    "approved_outreach": 0,
+    "qualified_pipeline": 0,
+    "product_distribution": {
+      "fx": 7,
+      "ap": 6,
+      "ar": 2
+    },
+    "generated_at": "2026-12-19T11:33:11.991001+00:00"
+  },
+  "accounts": [
+    {
+      "ticker": "1621",
+      "company": "Vico International Holdings",
+      "cluster": "fx",
+      "product": "ar",
+      "priority": "Explore opportunity",
+      "score": 20,
+      "status": "Draft review required",
+      "personas": [
+        "CFO",
+        "Financial Controller",
+        "Credit Control Manager",
+        "Head of Accounts Receivable"
+      ],
+      "strategy": {
+        "executive_summary": "Targeting Vico International Holdings to optimize AR management given their 30-day credit terms.",
+        "why_this_account": "Publicly disclosed credit terms indicate a structured AR process that may benefit from automation.",
+        "why_this_product": "Aspire's AR capabilities align with the company's need to manage trade receivables.",
+        "why_now": "Ongoing operational efficiency is a standard priority for finance teams managing trade credit.",
+        "pain_hypothesis": "Manual tracking of 30-day credit terms may create friction in cash flow visibility."
+      },
+      "intelligence": {
+        "signal_classification": "ongoing_context",
+        "observed_fact": "The company allows an average credit period of 30 days to its trade customers.",
+        "economic_hypothesis": "Managing 30-day credit terms effectively is essential for maintaining liquidity and reducing the administrative burden of manual reconciliation.",
+        "economic_lever": "working capital",
+        "buyer_persona": "Head of Accounts Receivable",
+        "buyer_objective": "Streamline the reconciliation of trade receivables to improve cash flow visibility.",
+        "diagnostic_offer": "Workflow mapping of current AR reconciliation process",
+        "offer_deliverable": "A comparative review of manual vs. automated reconciliation steps",
+        "qualification_threshold": "Verification of current AR volume and manual processing time",
+        "timing_rationale": "No specific trigger; ongoing operational efficiency is the primary driver."
+      },
+      "evidence": {
+        "references": [
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701228.pdf"
+        ],
+        "primary_source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701228.pdf",
+        "primary_quote": "The Group allows an average credit period of 30 days to its trade customers.",
+        "claims": [
+          {
+            "claim": "The company manages trade receivables and allows credit periods to customers.",
+            "quote": "The Group allows an average credit period of 30 days to its trade customers.",
+            "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701228.pdf"
+          }
+        ],
+        "quality": {
+          "primary_quote_matched": true,
+          "distinct_email_bodies": true,
+          "distinct_touch_objectives": true,
+          "generic_opening_detected": false,
+          "registered_claims": 1,
+          "matched_claim_quotes": 1,
+          "source_records_detected": 8
+        }
+      },
+      "campaign": {
+        "emails": [
+          {
+            "day": 1,
+            "subject": "Managing 30-day credit terms at Vico",
+            "body": "Hi [First Name], I noticed that Vico International Holdings manages trade receivables with a 30-day credit period. For finance teams, balancing these terms while maintaining cash flow visibility can often be a complex task. How does your team currently track and reconcile these incoming payments to ensure liquidity remains predictable? I would be interested to hear how you manage this process today. Best, [Sender]"
+          },
+          {
+            "day": 4,
+            "subject": "AR reconciliation efficiency",
+            "body": "Hi [First Name], following up on my previous note regarding your 30-day credit terms. Many finance leaders find that as transaction volumes grow, the manual effort required to reconcile these receivables can impact overall working capital efficiency. Are you currently looking at ways to reduce the time your team spends on manual data entry for these accounts? Best, [Sender]"
+          },
+          {
+            "day": 8,
+            "subject": "Diagnostic offer: AR workflow",
+            "body": "Hi [First Name], I am reaching out to see if you would be open to a brief diagnostic of your current AR workflow. We work with finance teams to map out their existing reconciliation steps and identify potential areas for efficiency. If this is of interest, I would be happy to share how we approach this review. Would you be open to a quick exchange on this? Best, [Sender]"
+          },
+          {
+            "day": 14,
+            "subject": "Checking in",
+            "body": "Hi [First Name], I understand that priorities shift and you may not be looking at your AR processes right now. I will step back for now, but please feel free to reach out if you would like to discuss how we support teams in managing trade receivables. Best, [Sender]"
+          }
+        ],
+        "linkedin": [
+          {
+            "type": "connection",
+            "message": "Hi [First Name], I am following Vico International's work in the fleet card and fuel sector. I would love to connect and learn more about your finance operations."
+          },
+          {
+            "type": "follow_up_1",
+            "message": "Thanks for connecting, [First Name]. I am curious how your team manages the 30-day credit terms for your customers. Is this a focus area for your finance team this year?"
+          },
+          {
+            "type": "follow_up_2",
+            "message": "Hi [First Name], just checking in. Would you be open to a brief chat about how you handle receivables reconciliation?"
+          }
+        ],
+        "cold_call": {
+          "opening": "Hi [First Name], I am calling regarding your AR processes at Vico.",
+          "qualification_question": "How does your team currently handle the reconciliation of your 30-day trade credit terms?",
+          "meeting_ask": "Would you be open to a short diagnostic session to review your current workflow?"
+        },
+        "questions": [
+          "What is the current process for tracking and collecting on the 30-day credit terms provided to your customers?",
+          "What is the approximate monthly volume of transactions processed under these credit terms?",
+          "Which systems or tools are currently used to manage your accounts receivable reconciliation?",
+          "Who is primarily responsible for the oversight of your credit control and collections strategy?",
+          "Are there any upcoming projects to review your finance operations or AR workflows?"
+        ],
+        "objections": [
+          {
+            "objection": "We are happy with our current process.",
+            "response": "That is fair. Many teams find their current process works until volume scales. Would you be open to a benchmark review to see how it compares to industry standards?"
+          },
+          {
+            "objection": "We don't have time for a call.",
+            "response": "I understand. Would you prefer I send over a brief summary of our diagnostic approach via email instead?"
+          },
+          {
+            "objection": "We don't use external AR tools.",
+            "response": "Understood. Many companies start with internal tools. Our diagnostic is simply to help you evaluate if your current setup is optimized for your growth."
+          }
+        ]
+      },
+      "gates": {
+        "account_researched": true,
+        "commercial_dossier_available": true,
+        "campaign_candidate": true,
+        "campaign_generated": true,
+        "campaign_schema_valid": true,
+        "financial_eligibility_verified": false,
+        "buyer_verified": false,
+        "claims_verified": false,
+        "human_approval": false,
+        "outreach_approved": false
+      },
+      "review_flags": [
+        "LinkedIn fallback from V1 requires review"
+      ],
+      "validation_errors": [],
+      "outreach_approved": false
+    },
+    {
+      "ticker": "3390",
+      "company": "Tycoon Group Holdings",
+      "cluster": "ar",
+      "product": "fx",
+      "priority": "Priority discovery",
+      "score": 30,
+      "status": "Draft review required",
+      "personas": [
+        "CFO",
+        "Treasury Manager",
+        "Finance Director",
+        "Financial Controller"
+      ],
+      "strategy": {
+        "executive_summary": "Targeting Tycoon Group's currency risk management in their healthcare distribution operations.",
+        "why_this_account": "Significant RMB exposure identified in public filings without active hedging.",
+        "why_this_product": "Aspire provides streamlined FX conversion and multi-currency account management.",
+        "why_now": "Ongoing need for efficient cross-border procurement in the healthcare sector.",
+        "pain_hypothesis": "Lack of hedging instruments for significant RMB exposure leaves the company vulnerable to currency volatility."
+      },
+      "intelligence": {
+        "signal_classification": "ongoing_context",
+        "observed_fact": "The company does not use derivative financial instruments to hedge against foreign currency volatility.",
+        "economic_hypothesis": "Managing RMB exposure without hedging instruments may create unnecessary volatility in reported financial results.",
+        "economic_lever": "financial control",
+        "buyer_persona": "CFO",
+        "buyer_objective": "Improve visibility and control over cross-border currency risk.",
+        "diagnostic_offer": "FX exposure benchmark",
+        "offer_deliverable": "A comparison of current FX execution processes against industry benchmarks for regional healthcare distribution.",
+        "qualification_threshold": "Verification of annual FX transaction volume and current banking partner structure.",
+        "timing_rationale": "Ongoing operational requirement for cross-border procurement in the healthcare sector."
+      },
+      "evidence": {
+        "references": [
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0910/2026091000346.pdf"
+        ],
+        "primary_source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0910/2026091000346.pdf",
+        "primary_quote": "During the Period, the Group did not use any derivative financial instruments to hedge against the volatility associated with foreign currency transactions",
+        "claims": [
+          {
+            "claim": "The company is exposed to currency risk from RMB and does not currently use derivative financial instruments for hedging.",
+            "quote": "During the Period, the Group did not use any derivative financial instruments to hedge against the volatility associated with foreign currency transactions",
+            "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0910/2026091000346.pdf"
+          }
+        ],
+        "quality": {
+          "primary_quote_matched": true,
+          "distinct_email_bodies": true,
+          "distinct_touch_objectives": true,
+          "generic_opening_detected": false,
+          "registered_claims": 1,
+          "matched_claim_quotes": 1,
+          "source_records_detected": 10
+        }
+      },
+      "campaign": {
+        "emails": [
+          {
+            "day": 1,
+            "subject": "Managing RMB exposure at Tycoon Group",
+            "body": "Hi [First Name],\n\nI noticed that Tycoon Group manages significant RMB exposure without the use of derivative hedging instruments. As you scale your regional healthcare distribution, how are you currently balancing the need for currency stability with your procurement requirements?\n\nI’m [Sender] from Aspire. We work with firms to streamline cross-border FX execution and improve visibility into regional cash flows. Would you be open to a brief exchange on how you are managing these currency flows today?\n\nBest,\n[Sender]"
+          },
+          {
+            "day": 4,
+            "subject": "Re: Managing RMB exposure at Tycoon Group",
+            "body": "Hi [First Name],\n\nFollowing up on my previous note regarding your FX operations. Beyond the volatility risk, many finance teams find that manual conversion processes create friction in their monthly reconciliation cycles.\n\nAre you currently satisfied with the speed and visibility of your cross-border payments, or is this an area you are looking to optimize this quarter?\n\nBest,\n[Sender]"
+          },
+          {
+            "day": 8,
+            "subject": "Benchmarking your FX workflow",
+            "body": "Hi [First Name],\n\nI’d like to offer a brief diagnostic of your current FX workflow. We can map your existing process against industry benchmarks for regional healthcare distributors to identify potential efficiency gains in your payment execution.\n\nThis is a low-effort review that provides an objective look at your current setup. Would you be interested in seeing how this might apply to your operations?\n\nBest,\n[Sender]"
+          },
+          {
+            "day": 14,
+            "subject": "Tycoon Group / Aspire",
+            "body": "Hi [First Name],\n\nI understand you have a busy schedule and may not be looking to review your FX processes at this time. I will step back for now.\n\nIf you ever need a second opinion on your cross-border payment structure or want to explore how to improve cash visibility, please feel free to reach out. I’m happy to share our insights whenever the timing is better for you.\n\nBest,\n[Sender]"
+          }
+        ],
+        "linkedin": [
+          {
+            "type": "connection",
+            "message": "Hi [First Name], I’ve been following Tycoon Group’s regional expansion. I’m interested in how you’re managing cross-border currency flows and would love to connect."
+          },
+          {
+            "type": "follow_up_1",
+            "message": "Thanks for connecting. I’m curious—how is your team currently managing RMB exposure given the current volatility?"
+          },
+          {
+            "type": "follow_up_2",
+            "message": "Would you be open to a quick benchmark of your current FX execution process? No pressure, just sharing some insights relevant to your sector."
+          }
+        ],
+        "cold_call": {
+          "opening": "Hi [First Name], this is [Sender] from Aspire. I'm calling because I noticed Tycoon Group has significant RMB exposure and I wanted to see how you are managing that currency risk.",
+          "qualification_question": "How does your team currently handle the conversion of RMB for your regional procurement?",
+          "meeting_ask": "Would you be open to a 10-minute conversation to compare your current FX process against industry standards?"
+        },
+        "questions": [
+          "How does the company currently manage currency conversion for its cross-border e-commerce and procurement operations?",
+          "What is the total annual volume of your cross-border FX transactions?",
+          "Which banking partners are you currently using for your international payment and FX needs?",
+          "Who is primarily responsible for the oversight of your regional treasury and FX strategy?",
+          "Are there any specific initiatives planned for the next two quarters to improve your financial operational efficiency?"
+        ],
+        "objections": [
+          {
+            "objection": "We are happy with our current bank.",
+            "response": "That is common. Many of our clients keep their primary bank but use us to streamline specific FX corridors for better speed and visibility."
+          },
+          {
+            "objection": "We don't have time for a review.",
+            "response": "I understand. Would you prefer I send over a brief summary of our benchmarking approach for you to review when you have a moment?"
+          },
+          {
+            "objection": "We don't hedge.",
+            "response": "Understood. Many firms prefer to manage risk through operational efficiency rather than derivatives. I'd be interested to hear how you manage that risk operationally."
+          }
+        ]
+      },
+      "gates": {
+        "account_researched": true,
+        "commercial_dossier_available": true,
+        "campaign_candidate": true,
+        "campaign_generated": true,
+        "campaign_schema_valid": true,
+        "financial_eligibility_verified": false,
+        "buyer_verified": false,
+        "claims_verified": false,
+        "human_approval": false,
+        "outreach_approved": false
+      },
+      "review_flags": [
+        "Hedging language requires product review"
+      ],
+      "validation_errors": [],
+      "outreach_approved": false
+    },
+    {
+      "ticker": "1633",
+      "company": "Sheung Yue Group Holdings",
+      "cluster": "ap",
+      "product": "ap",
+      "priority": "Explore opportunity",
+      "score": 20,
+      "status": "Draft review required",
+      "personas": [
+        "CFO",
+        "Financial Controller",
+        "Head of Accounts Payable",
+        "Procurement Director"
+      ],
+      "strategy": {
+        "executive_summary": "Targeting new leadership at Sheung Yue Group following the October 2026 board restructuring to offer AP process optimization.",
+        "why_this_account": "Significant management changes indicate a potential appetite for operational review.",
+        "why_this_product": "Aspire's AP solution addresses the need for streamlined reconciliation in high-volume construction environments.",
+        "why_now": "The recent appointment of a new CEO and Chairlady creates a strategic window for process improvement discussions.",
+        "pain_hypothesis": "Manual reconciliation of high-volume trade payables may be creating friction in financial operations."
+      },
+      "intelligence": {
+        "signal_classification": "ongoing_context",
+        "observed_fact": "Sheung Yue Group Holdings underwent a significant board and management restructuring effective 1 October 2026.",
+        "economic_hypothesis": "New leadership often initiates reviews of operational efficiency and vendor management processes to optimize cash visibility.",
+        "economic_lever": "cash visibility",
+        "buyer_persona": "Chief Executive Officer",
+        "buyer_objective": "Streamlining financial workflows during leadership transition.",
+        "diagnostic_offer": "Workflow mapping",
+        "offer_deliverable": "A comparative map of current AP approval workflows against industry benchmarks.",
+        "qualification_threshold": "Verification of current payment volume and internal approval hierarchy.",
+        "timing_rationale": "Post-restructuring is a natural window for leadership to evaluate operational efficiency."
+      },
+      "evidence": {
+        "references": [
+          "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0930/2026093002893.pdf",
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0618/2026061802012.pdf"
+        ],
+        "primary_source": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0930/2026093002893.pdf",
+        "primary_quote": "The Board announced that with effect from 1 October 2026: (1) Mr. Chan Lap Wai Gary has resigned... (3) Ms. Liang Ying has been appointed as an executive Director and chairlady... (4) Mr. Chen Yifang has been appointed as an executive Director, Chief Executive Officer",
+        "claims": [
+          {
+            "claim": "The company manages trade payables with credit terms of 30 to 60 days.",
+            "quote": "The Group’s trade payables are non-interest bearing and generally have credit terms of 30 to 60 days.",
+            "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0618/2026061802012.pdf"
+          }
+        ],
+        "quality": {
+          "primary_quote_matched": false,
+          "distinct_email_bodies": true,
+          "distinct_touch_objectives": true,
+          "generic_opening_detected": false,
+          "registered_claims": 1,
+          "matched_claim_quotes": 1,
+          "source_records_detected": 14
+        }
+      },
+      "campaign": {
+        "emails": [
+          {
+            "day": 1,
+            "subject": "Operational efficiency at Sheung Yue Group",
+            "body": "Dear [First Name], Following the recent leadership changes at Sheung Yue Group, I am reaching out to understand your priorities for operational efficiency. As you settle into your new mandate, how are you currently evaluating the effectiveness of your accounts payable and vendor management processes? We have helped similar firms streamline their payment workflows to improve overall cash visibility. Would you be open to a brief discussion on how these processes are currently structured under the new leadership?"
+          },
+          {
+            "day": 4,
+            "subject": "Improving cash visibility",
+            "body": "Dear [First Name], Managing trade payables with 30 to 60-day terms often requires significant administrative oversight. When leadership changes occur, gaining real-time visibility into these outflows becomes a priority for many executives. Are you finding that your current financial systems provide the clarity needed to manage these vendor obligations effectively? I would welcome the opportunity to share how we assist teams in centralizing this data for better decision-making."
+          },
+          {
+            "day": 8,
+            "subject": "Diagnostic offer for AP workflows",
+            "body": "Dear [First Name], To assist in your operational review, I would like to offer a complimentary workflow mapping diagnostic. We can map one of your current AP approval processes to identify potential areas for time savings and improved control. This is a low-friction way to benchmark your current setup against industry standards. Would you be interested in a 15-minute session to walk through this diagnostic?"
+          },
+          {
+            "day": 14,
+            "subject": "Checking in",
+            "body": "Dear [First Name], I understand that your schedule is likely very full during this transition period. I am writing to see if you have had any thoughts on reviewing your current accounts payable processes. If this is not a priority for the team right now, I am happy to reconnect at a more suitable time. Please let me know if you would like me to follow up in a few months instead."
+          }
+        ],
+        "linkedin": [
+          {
+            "type": "connection",
+            "message": "Hi [First Name], following the recent leadership changes at Sheung Yue Group, I'm interested in connecting to share insights on optimizing AP workflows for construction firms. Best, [Sender]"
+          },
+          {
+            "type": "follow_up_1",
+            "message": "Thanks for connecting, [First Name]. Given your focus on operational efficiency, I'd love to share how we help teams gain better visibility into their trade payables."
+          },
+          {
+            "type": "follow_up_2",
+            "message": "Hi [First Name], would you be open to a quick diagnostic of your current AP approval workflow? It's a simple way to benchmark your processes against industry standards."
+          }
+        ],
+        "cold_call": {
+          "opening": "Hi [First Name], this is [Sender] from Aspire. I'm calling because I noticed the recent leadership changes at Sheung Yue Group and wanted to see if you are currently reviewing your financial operational workflows.",
+          "qualification_question": "How does your finance team currently manage the reconciliation of high-value payments to your top suppliers?",
+          "meeting_ask": "Would you be open to a brief meeting to discuss how we might help streamline your AP process?"
+        },
+        "questions": [
+          "How does the finance team currently manage the reconciliation of high-value payments to your top five suppliers?",
+          "What is the current process for tracking progress payments and managing the ageing of trade payables?",
+          "Who is currently responsible for the final approval of vendor payments within the new leadership structure?",
+          "Are there any plans to expand procurement or operations outside of Hong Kong that would necessitate foreign currency transactions?",
+          "What is the expected timeline for any planned upgrades to your internal financial control systems?"
+        ],
+        "objections": [
+          {
+            "objection": "We are happy with our current bank.",
+            "response": "That is common. We often work alongside existing banks to provide a specialized layer for AP automation rather than replacing your core banking relationship."
+          },
+          {
+            "objection": "We are too busy with the leadership transition.",
+            "response": "I completely understand. My goal is to provide a low-effort diagnostic that requires minimal time from your team. Perhaps we can revisit this when your schedule clears?"
+          },
+          {
+            "objection": "We don't have a need for this.",
+            "response": "Understood. If your processes are already optimized, I respect that. Would you be open to keeping in touch should your operational needs change in the future?"
+          }
+        ]
+      },
+      "gates": {
+        "account_researched": true,
+        "commercial_dossier_available": true,
+        "campaign_candidate": true,
+        "campaign_generated": true,
+        "campaign_schema_valid": true,
+        "financial_eligibility_verified": false,
+        "buyer_verified": false,
+        "claims_verified": false,
+        "human_approval": false,
+        "outreach_approved": false
+      },
+      "review_flags": [
+        "Primary evidence quotation requires review"
+      ],
+      "validation_errors": [],
+      "outreach_approved": false
+    },
+    {
+      "ticker": "1690",
+      "company": "Lap Kei Engineering (Holdings)",
+      "cluster": "ap",
+      "product": "ap",
+      "priority": "Priority discovery",
+      "score": 30,
+      "status": "Draft review required",
+      "personas": [
+        "CFO",
+        "Financial Controller",
+        "Head of Accounts Payable",
+        "Procurement Director"
+      ],
+      "strategy": {
+        "executive_summary": "Targeting the Financial Controller to address AP process efficiency given the high volume of sub-contracting payables.",
+        "why_this_account": "Significant trade payables indicate a high-volume transactional environment suitable for Aspire's AP solutions.",
+        "why_this_product": "Aspire provides tools to centralize and automate invoice approvals, directly addressing the complexity of sub-contractor management.",
+        "why_now": "Operational efficiency is critical for engineering firms managing complex project-based costs.",
+        "pain_hypothesis": "Manual reconciliation of sub-contracting invoices against project milestones may be consuming excessive administrative time."
+      },
+      "intelligence": {
+        "signal_classification": "ongoing_context",
+        "observed_fact": "Lap Kei Engineering manages substantial trade payables related to sub-contracting and material costs.",
+        "economic_hypothesis": "High volume of sub-contracting costs creates administrative friction in invoice reconciliation and approval workflows.",
+        "economic_lever": "processing time",
+        "buyer_persona": "Financial Controller",
+        "buyer_objective": "Streamline accounts payable workflows to improve operational efficiency.",
+        "diagnostic_offer": "Workflow mapping",
+        "offer_deliverable": "A comparison of current AP approval steps against standard industry benchmarks for engineering firms.",
+        "qualification_threshold": "Verification of current AP software stack and monthly invoice volume.",
+        "timing_rationale": "Ongoing operational scale requires consistent AP management regardless of revenue fluctuations."
+      },
+      "evidence": {
+        "references": [
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032602118.pdf"
+        ],
+        "primary_source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032602118.pdf",
+        "primary_quote": "Total trade and other payables 118,326 204,769",
+        "claims": [
+          {
+            "claim": "The company manages substantial trade payables and sub-contracting costs.",
+            "quote": "Total trade and other payables 118,326 204,769",
+            "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032602118.pdf"
+          }
+        ],
+        "quality": {
+          "primary_quote_matched": true,
+          "distinct_email_bodies": true,
+          "distinct_touch_objectives": true,
+          "generic_opening_detected": false,
+          "registered_claims": 1,
+          "matched_claim_quotes": 1,
+          "source_records_detected": 15
+        }
+      },
+      "campaign": {
+        "emails": [
+          {
+            "day": 1,
+            "subject": "AP workflow efficiency at Lap Kei Engineering",
+            "body": "Hi [First Name], given the scale of trade payables Lap Kei Engineering manages for sub-contracting and materials, I am curious how your team handles the reconciliation process. Are you finding that manual invoice approvals are creating bottlenecks in your project accounting? I’d be interested to share how we help similar engineering firms streamline these workflows. Would you be open to a brief exchange on your current process? Best, [Sender]."
+          },
+          {
+            "day": 4,
+            "subject": "Re: AP workflow efficiency",
+            "body": "Hi [First Name], following up on my previous note. Beyond the time spent on manual approvals, many finance teams find that decentralized expense management adds further complexity to project cost tracking. Does your current setup allow for real-time visibility into these project-related costs? I’d welcome the chance to discuss how a more integrated approach might impact your team's processing time. Best, [Sender]."
+          },
+          {
+            "day": 8,
+            "subject": "Diagnostic offer: AP workflow mapping",
+            "body": "Hi [First Name], I’ve been looking into common friction points in engineering AP workflows. I’d like to offer a brief diagnostic: we can map one of your current AP approval workflows against industry benchmarks to identify potential areas for time savings. This is a low-effort review that provides a clear view of your current process efficiency. Would you be interested in seeing how this might look for your team? Best, [Sender]."
+          },
+          {
+            "day": 14,
+            "subject": "Checking in",
+            "body": "Hi [First Name], I understand priorities shift quickly. I’ll step back for now, but I’m happy to remain a resource if you decide to review your AP processes later this year. If you have any questions regarding how Aspire supports engineering firms in Hong Kong, please feel free to reach out. Best, [Sender]."
+          }
+        ],
+        "linkedin": [
+          {
+            "type": "connection",
+            "message": "Hi [First Name], I follow Lap Kei Engineering's work in building services. I'm interested in how you manage AP workflows for sub-contracting costs and would love to connect."
+          },
+          {
+            "type": "follow_up_1",
+            "message": "Thanks for connecting. I work with finance teams to streamline high-volume AP processes. Are you currently looking at ways to reduce manual reconciliation time?"
+          },
+          {
+            "type": "follow_up_2",
+            "message": "Hi [First Name], I’ve put together a brief diagnostic on AP workflow mapping for engineering firms. Would you be open to a quick look?"
+          }
+        ],
+        "cold_call": {
+          "opening": "Hi [First Name], I'm calling from Aspire regarding your AP processes at Lap Kei Engineering.",
+          "qualification_question": "How does your team currently handle the reconciliation of sub-contracting invoices against project milestones?",
+          "meeting_ask": "Would you be open to a 10-minute conversation to compare your current workflow against industry benchmarks?"
+        },
+        "questions": [
+          "How does your team currently manage the reconciliation of sub-contracting invoices against project milestones?",
+          "What is the approximate monthly volume of invoices your team processes?",
+          "Which software or manual tools are currently used to manage your accounts payable?",
+          "Who is primarily responsible for approving project-related expenses within the finance department?",
+          "Are there any upcoming initiatives to upgrade your financial systems this year?"
+        ],
+        "objections": [
+          {
+            "objection": "We are happy with our current process.",
+            "response": "That is fair. Many firms find their current process works until the volume of sub-contracting costs scales. Would you be open to a benchmark review just to see how you compare to industry standards?"
+          },
+          {
+            "objection": "We don't have time for a call.",
+            "response": "I understand. Would you prefer I send over a brief summary of our workflow mapping diagnostic via email instead?"
+          },
+          {
+            "objection": "We are not looking for new vendors.",
+            "response": "Understood. I am not looking to replace your core system today, but rather to share how we might augment your existing AP workflow to save time. Would that be of interest?"
+          }
+        ]
+      },
+      "gates": {
+        "account_researched": true,
+        "commercial_dossier_available": true,
+        "campaign_candidate": true,
+        "campaign_generated": true,
+        "campaign_schema_valid": true,
+        "financial_eligibility_verified": false,
+        "buyer_verified": false,
+        "claims_verified": false,
+        "human_approval": false,
+        "outreach_approved": false
+      },
+      "review_flags": [],
+      "validation_errors": [],
+      "outreach_approved": false
+    },
+    {
+      "ticker": "1705",
+      "company": "B & S International Holdings",
+      "cluster": "fx",
+      "product": "fx",
+      "priority": "Priority discovery",
+      "score": 30,
+      "status": "Draft review required",
+      "personas": [
+        "CFO",
+        "Treasury Manager",
+        "Finance Director",
+        "Financial Controller"
+      ],
+      "strategy": {
+        "executive_summary": "Targeting B & S International Holdings to address FX exposure related to overseas procurement.",
+        "why_this_account": "Publicly disclosed FX risk in annual reporting indicates a clear need for efficient cross-border payment solutions.",
+        "why_this_product": "Aspire provides a platform to streamline multi-currency payments and reduce transaction overhead.",
+        "why_now": "No specific trigger; strategy relies on long-term value proposition for high-volume importers.",
+        "pain_hypothesis": "Managing payments across multiple currencies (JPY, TWD, RMB, USD) may create unnecessary transaction costs and reconciliation complexity."
+      },
+      "intelligence": {
+        "signal_classification": "ongoing_context",
+        "observed_fact": "The company is exposed to foreign currency risk from the purchase of goods from overseas suppliers.",
+        "economic_hypothesis": "Centralizing cross-border payments can reduce the administrative friction and transaction costs associated with managing multiple supplier currencies.",
+        "economic_lever": "transaction cost",
+        "buyer_persona": "CFO",
+        "buyer_objective": "Optimize cross-border payment efficiency and transparency.",
+        "diagnostic_offer": "FX corridor benchmarking",
+        "offer_deliverable": "A comparison of current versus market-standard transaction costs for one primary currency corridor.",
+        "qualification_threshold": "Annual cross-border payment volume exceeding HKD 5M.",
+        "timing_rationale": "No specific trigger identified; outreach is based on ongoing operational exposure."
+      },
+      "evidence": {
+        "references": [
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113002014.pdf"
+        ],
+        "primary_source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113002014.pdf",
+        "primary_quote": "The Group operates in Hong Kong and is exposed to foreign currency risk from the purchase of goods from overseas suppliers",
+        "claims": [
+          {
+            "claim": "The company is exposed to foreign currency risk from purchasing goods from overseas suppliers.",
+            "quote": "The Group operates in Hong Kong and is exposed to foreign currency risk from the purchase of goods from overseas suppliers",
+            "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113002014.pdf"
+          }
+        ],
+        "quality": {
+          "primary_quote_matched": true,
+          "distinct_email_bodies": true,
+          "distinct_touch_objectives": true,
+          "generic_opening_detected": false,
+          "registered_claims": 1,
+          "matched_claim_quotes": 1,
+          "source_records_detected": 10
+        }
+      },
+      "campaign": {
+        "emails": [
+          {
+            "day": 1,
+            "subject": "Managing FX exposure at B & S International",
+            "body": "Hi [First Name], I noticed in your recent filings that B & S International manages ongoing foreign currency risk from overseas supplier purchases. As you navigate these cross-border payments, how do you currently balance the need for currency exposure management with the transaction costs involved? I am interested in how your team approaches this process. Would you be open to a brief exchange on how similar firms are streamlining these payments? Best, [Sender]"
+          },
+          {
+            "day": 4,
+            "subject": "Re: Managing FX exposure at B & S International",
+            "body": "Hi [First Name], following up on my previous note. Beyond the currency risk itself, many finance teams find that the administrative time spent on manual payment processing for multiple currencies adds significant complexity to their monthly close. Are you finding that your current payment workflows are keeping pace with your procurement needs, or is there friction in reconciling these cross-border transactions? Best, [Sender]"
+          },
+          {
+            "day": 8,
+            "subject": "Benchmarking your FX corridors",
+            "body": "Hi [First Name], I’d like to offer a simple diagnostic to help you benchmark your current FX transaction costs against market standards for one of your primary corridors. This would provide a clear view of your current efficiency without any obligation. Would you be interested in seeing how this comparison looks for your team? Best, [Sender]"
+          },
+          {
+            "day": 14,
+            "subject": "Checking in",
+            "body": "Hi [First Name], I understand that optimizing payment infrastructure is a long-term project. I will step back for now, but I am happy to provide that corridor benchmark whenever your team is ready to review your current FX processes. If you have any questions in the meantime, please feel free to reach out. Best, [Sender]"
+          }
+        ],
+        "linkedin": [
+          {
+            "type": "connection",
+            "message": "Hi [First Name], I'm exploring how Hong Kong finance teams manage international supplier payments. Would be great to connect."
+          },
+          {
+            "type": "follow_up_1",
+            "message": "Thanks for connecting. How does your team currently manage currency conversion and international supplier payments? I'm interested in understanding where finance workflows could be simplified."
+          },
+          {
+            "type": "follow_up_2",
+            "message": "Would a short review of your cross-border payment workflow be useful? We could map the current process and identify whether there is a relevant fit for Aspire."
+          }
+        ],
+        "cold_call": {
+          "opening": "Hi [First Name], this is [Sender] from Aspire. I'm calling because I saw your disclosure regarding FX risk in your recent filings.",
+          "qualification_question": "How do you currently manage the transaction costs associated with your overseas supplier payments?",
+          "meeting_ask": "Would you be open to a 10-minute conversation to see if our FX corridor benchmarking could provide value to your team?"
+        },
+        "questions": [
+          "What is your annual volume of cross-border payments to overseas suppliers?",
+          "Which banking partners do you currently rely on for your FX and international payment needs?",
+          "How does your finance team currently manage supplier invoice verification and payment scheduling across your 64 retail outlets?",
+          "Who is primarily responsible for approving and executing international payment workflows?",
+          "Are there any upcoming initiatives to upgrade your treasury or payment infrastructure?"
+        ],
+        "objections": [
+          {
+            "objection": "We are happy with our current bank.",
+            "response": "That is common. Many of our clients keep their primary bank but use us to optimize specific corridors where they see higher costs."
+          },
+          {
+            "objection": "We don't have time for a call.",
+            "response": "I understand. Would you prefer I send a brief summary of our benchmarking approach via email for you to review when you have a moment?"
+          },
+          {
+            "objection": "Is this a free service?",
+            "response": "The diagnostic is a complimentary assessment to help you evaluate your current costs. Any further engagement is subject to your review and approval."
+          }
+        ]
+      },
+      "gates": {
+        "account_researched": true,
+        "commercial_dossier_available": true,
+        "campaign_candidate": true,
+        "campaign_generated": true,
+        "campaign_schema_valid": true,
+        "financial_eligibility_verified": false,
+        "buyer_verified": false,
+        "claims_verified": false,
+        "human_approval": false,
+        "outreach_approved": false
+      },
+      "review_flags": [
+        "LinkedIn sequence editorially repaired; human commercial review required."
+      ],
+      "validation_errors": [],
+      "outreach_approved": false
+    },
+    {
+      "ticker": "8305",
+      "company": "Sheng Tang Holdings",
+      "cluster": "ap",
+      "product": "ap",
+      "priority": "Explore opportunity",
+      "score": 20,
+      "status": "Draft review required",
+      "personas": [
+        "CFO",
+        "Financial Controller",
+        "Head of Accounts Payable",
+        "Procurement Director"
+      ],
+      "strategy": {
+        "executive_summary": "Targeting the finance function to address potential inefficiencies in high-volume AP and administrative spend management.",
+        "why_this_account": "Significant trade and retention payables suggest a high volume of complex payment processing.",
+        "why_this_product": "Aspire's AP automation aligns with the need to manage subcontractor payments and retention.",
+        "why_now": "No timely trigger exists; outreach is proactive based on operational scale.",
+        "pain_hypothesis": "Complex subcontractor payment structures may lead to manual reconciliation bottlenecks."
+      },
+      "intelligence": {
+        "signal_classification": "ongoing_context",
+        "observed_fact": "The company maintains significant trade and retention payables.",
+        "economic_hypothesis": "Manual reconciliation of retention payables and subcontractor invoices may create operational friction.",
+        "economic_lever": "processing time",
+        "buyer_persona": "Financial Controller",
+        "buyer_objective": "Improve visibility and efficiency in AP workflows.",
+        "diagnostic_offer": "Workflow mapping",
+        "offer_deliverable": "A review of one current AP approval workflow against standard industry benchmarks.",
+        "qualification_threshold": "Verification of current AP volume and manual process intensity.",
+        "timing_rationale": "No specific time-bound trigger exists; outreach is based on ongoing operational scale."
+      },
+      "evidence": {
+        "references": [
+          "https://www.hkexnews.hk/listedco/listconews/gem/2026/0814/2026081401931.pdf",
+          "https://www1.hkexnews.hk/listedco/listconews/gem/2026/0416/2026041602166.pdf"
+        ],
+        "primary_source": "https://www.hkexnews.hk/listedco/listconews/gem/2026/0814/2026081401931.pdf",
+        "primary_quote": "Total trade and other payables 39,086",
+        "claims": [
+          {
+            "claim": "The company manages significant trade payables and retention payables.",
+            "quote": "Total trade and other payables 39,086",
+            "source": "https://www.hkexnews.hk/listedco/listconews/gem/2026/0814/2026081401931.pdf"
+          },
+          {
+            "claim": "Administrative expenses include transportation, motor vehicle expenses, and professional services.",
+            "quote": "Administrative expenses primarily consist of staff costs, depreciation, transportation and motor vehicle expense, professional service and other cost incurred for daily operation.",
+            "source": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/0416/2026041602166.pdf"
+          }
+        ],
+        "quality": {
+          "primary_quote_matched": true,
+          "distinct_email_bodies": true,
+          "distinct_touch_objectives": true,
+          "generic_opening_detected": false,
+          "registered_claims": 2,
+          "matched_claim_quotes": 2,
+          "source_records_detected": 9
+        }
+      },
+      "campaign": {
+        "emails": [
+          {
+            "day": 1,
+            "subject": "Managing trade and retention payables at Sheng Tang Holdings",
+            "body": "Hi [First Name],\n\nI noticed that Sheng Tang Holdings manages a significant volume of trade and retention payables. For finance teams in the construction sector, these complex payment structures often lead to manual reconciliation challenges.\n\nHow does your team currently handle the reconciliation of retention payables and subcontractor invoices to ensure accuracy? I would be interested to hear how you manage these workflows.\n\nBest regards,\n[Sender]"
+          },
+          {
+            "day": 4,
+            "subject": "Visibility into administrative and operational spend",
+            "body": "Hi [First Name],\n\nBeyond trade payables, I understand that administrative costs—such as transportation and professional services—are a core part of your daily operations. \n\nCentralizing these expenses often provides better visibility and control for finance leaders. How do you currently manage and approve employee expenses and operational costs like vehicle maintenance? \n\nI look forward to your thoughts.\n\nBest regards,\n[Sender]"
+          },
+          {
+            "day": 8,
+            "subject": "Diagnostic: AP workflow efficiency",
+            "body": "Hi [First Name],\n\nMany finance teams we work with find that mapping their current AP approval workflow helps identify hidden bottlenecks in processing time. \n\nIf it would be helpful, I can offer a brief diagnostic to map one of your current AP approval workflows against industry benchmarks. This is purely for your internal review and requires no commitment. \n\nWould you be open to a quick exchange to see if this might be useful for your team?\n\nBest regards,\n[Sender]"
+          },
+          {
+            "day": 14,
+            "subject": "Following up",
+            "body": "Hi [First Name],\n\nI am following up to see if you have any interest in discussing your current AP or spend management processes. \n\nIf this is not a priority for you right now, I completely understand. I will step back for now, but please feel free to reach out if you would like to explore how we might support your finance operations in the future.\n\nBest regards,\n[Sender]"
+          }
+        ],
+        "linkedin": [
+          {
+            "type": "connection",
+            "message": "Hi [First Name], I follow Sheng Tang Holdings' work in the construction sector. I'm interested in how your team manages AP and retention payables. Would love to connect."
+          },
+          {
+            "type": "follow_up_1",
+            "message": "Thanks for connecting. I'm curious—how does your team handle the reconciliation of retention payables and subcontractor invoices?"
+          },
+          {
+            "type": "follow_up_2",
+            "message": "Hi [First Name], I've put together a brief diagnostic offer for AP workflow mapping. Would you be open to seeing if it adds value to your current process?"
+          }
+        ],
+        "cold_call": {
+          "opening": "Hi [First Name], I'm calling from Aspire regarding your AP processes.",
+          "qualification_question": "How does your team currently handle the reconciliation of retention payables and subcontractor invoices?",
+          "meeting_ask": "Would you be open to a brief diagnostic of your current AP workflow?"
+        },
+        "questions": [
+          "What is your current monthly transaction volume for subcontractor payments?",
+          "How does your finance team currently handle the reconciliation of retention payables and subcontractor invoices?",
+          "Which platform or system do you currently use to manage your accounts payable?",
+          "Who is primarily responsible for the oversight of your AP approval workflows?",
+          "Are you currently evaluating any changes to your financial management systems for the coming quarter?"
+        ],
+        "objections": [
+          {
+            "objection": "We are happy with our current process.",
+            "response": "That is fair. Many teams we speak with feel the same until they map out the manual hours involved. Would you be open to a quick diagnostic just to benchmark your current efficiency?"
+          },
+          {
+            "objection": "We don't have time for a call.",
+            "response": "I understand you are busy. Would you prefer I send over a brief summary of how we help teams manage retention payables instead?"
+          },
+          {
+            "objection": "We are not looking for new software.",
+            "response": "I understand. My goal is not to push a sale, but to offer a diagnostic that might provide some insight into your current workflow. If you are ever open to a review, I am here."
+          }
+        ]
+      },
+      "gates": {
+        "account_researched": true,
+        "commercial_dossier_available": true,
+        "campaign_candidate": true,
+        "campaign_generated": true,
+        "campaign_schema_valid": true,
+        "financial_eligibility_verified": false,
+        "buyer_verified": false,
+        "claims_verified": false,
+        "human_approval": false,
+        "outreach_approved": false
+      },
+      "review_flags": [],
+      "validation_errors": [],
+      "outreach_approved": false
+    },
+    {
+      "ticker": "9876",
+      "company": "Ocean One Holding",
+      "cluster": "fx",
+      "product": "fx",
+      "priority": "Priority discovery",
+      "score": 30,
+      "status": "Draft review required",
+      "personas": [
+        "CFO",
+        "Treasury Manager",
+        "Finance Director",
+        "Financial Controller"
+      ],
+      "strategy": {
+        "executive_summary": "Targeting the Financial Controller to discuss FX payment efficiency given the company's JPY/USD cost base vs HKD revenue.",
+        "why_this_account": "Clear evidence of cross-border currency mismatch in procurement.",
+        "why_this_product": "Aspire provides cross-border payment solutions that may reduce transaction friction.",
+        "why_now": "No specific trigger; ongoing operational relevance.",
+        "pain_hypothesis": "Current FX management may rely on manual or high-cost conversion processes."
+      },
+      "intelligence": {
+        "signal_classification": "ongoing_context",
+        "observed_fact": "Ocean One Holding makes payments in JPY and USD while receiving revenue primarily in HKD.",
+        "economic_hypothesis": "The reliance on a cost-plus pricing model to manage FX exposure may introduce inefficiencies compared to direct cross-border payment optimization.",
+        "economic_lever": "transaction cost",
+        "buyer_persona": "Financial Controller",
+        "buyer_objective": "Optimize cross-border payment efficiency and reduce FX conversion friction.",
+        "diagnostic_offer": "FX corridor benchmarking",
+        "offer_deliverable": "Comparison of current FX conversion costs against market benchmarks for JPY and USD corridors.",
+        "qualification_threshold": "Verification of current payment volumes and existing banking relationships.",
+        "timing_rationale": "No timely trigger exists; outreach is based on ongoing operational context."
+      },
+      "evidence": {
+        "references": [
+          "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0612/2026061200820.pdf"
+        ],
+        "primary_source": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0612/2026061200820.pdf",
+        "primary_quote": "certain of the product costs or payments are denominated in foreign currencies such as Japanese Yen and United States Dollars, which are currencies different from the revenue which is mainly in Hong Kong Dollars.",
+        "claims": [
+          {
+            "claim": "The company makes payments in JPY and USD while receiving revenue primarily in HKD.",
+            "quote": "certain of the product costs or payments are denominated in foreign currencies such as Japanese Yen and United States Dollars, which are currencies different from the revenue which is mainly in Hong Kong Dollars.",
+            "source": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0612/2026061200820.pdf"
+          }
+        ],
+        "quality": {
+          "primary_quote_matched": true,
+          "distinct_email_bodies": true,
+          "distinct_touch_objectives": true,
+          "generic_opening_detected": false,
+          "registered_claims": 1,
+          "matched_claim_quotes": 1,
+          "source_records_detected": 11
+        }
+      },
+      "campaign": {
+        "emails": [
+          {
+            "day": 1,
+            "subject": "FX payment efficiency for Ocean One Holding",
+            "body": "Hi [First Name], I noticed that Ocean One Holding manages significant payments in JPY and USD against HKD revenue. As you navigate these cross-border requirements, how do you currently manage the FX conversion costs when paying your overseas suppliers? I am [Sender] from Aspire, and we work with firms to streamline these international payment flows. I would be interested to hear if you have explored ways to optimize these specific corridors. Would you be open to a brief exchange on your current approach?"
+          },
+          {
+            "day": 4,
+            "subject": "Re: FX payment efficiency for Ocean One Holding",
+            "body": "Hi [First Name], following up on my previous note. Beyond the direct conversion costs, many finance teams find that the reconciliation of these multi-currency payments adds significant administrative time. Are you finding that your current process for tracking these payments against your ERP system is as efficient as you would like? I am curious if you have evaluated alternative methods to reduce the manual effort involved in these cross-border settlements."
+          },
+          {
+            "day": 8,
+            "subject": "Benchmarking your FX corridors",
+            "body": "Hi [First Name], I understand your time is valuable. To make this more practical, I can offer a brief diagnostic of one of your active FX corridors. We can compare your current conversion costs against market benchmarks to see if there is potential for improvement. This is a simple, no-obligation way to assess your current setup. Would you be interested in a quick review of one of your JPY or USD payment flows?"
+          },
+          {
+            "day": 14,
+            "subject": "Checking in",
+            "body": "Hi [First Name], I am checking in one last time regarding your FX payment processes. I understand that priorities shift, so I will step back for now. If you find that optimizing your cross-border payment costs becomes a focus later this year, please feel free to reach out. I would be happy to share our benchmarking diagnostic then. Best regards, [Sender]."
+          }
+        ],
+        "linkedin": [
+          {
+            "type": "connection",
+            "message": "Hi [First Name], I follow Ocean One Holding's work in the food sector. I am interested in how you manage FX conversion for your JPY/USD suppliers. Would love to connect."
+          },
+          {
+            "type": "follow_up_1",
+            "message": "Thanks for connecting. I am curious if you have recently reviewed your FX corridor costs for your overseas suppliers?"
+          },
+          {
+            "type": "follow_up_2",
+            "message": "I have some benchmarking data on JPY/USD corridors that might be useful for your team. Would you be open to a quick look?"
+          }
+        ],
+        "cold_call": {
+          "opening": "Hi [First Name], this is [Sender] from Aspire. I am calling because I saw your work at Ocean One Holding regarding your cross-border payments.",
+          "qualification_question": "How do you currently manage the FX conversion costs when paying your overseas suppliers in JPY and USD?",
+          "meeting_ask": "Would you be open to a 10-minute diagnostic to compare your current FX corridor costs?"
+        },
+        "questions": [
+          "What is your current monthly transaction volume for JPY and USD payments?",
+          "How do you currently manage the FX conversion costs when paying your overseas suppliers in JPY and USD?",
+          "Which banking or fintech partners are you currently using for these international settlements?",
+          "Who is primarily responsible for the approval of these cross-border payments within the finance team?",
+          "Are you planning to review your treasury or payment infrastructure in the next quarter?"
+        ],
+        "objections": [
+          {
+            "objection": "We are happy with our current bank.",
+            "response": "That is common. Many of our clients keep their primary bank but use us for specific corridors to optimize costs."
+          },
+          {
+            "objection": "We don't have time for a call.",
+            "response": "I understand. Would you prefer I send over a summary of the benchmarking diagnostic via email instead?"
+          },
+          {
+            "objection": "Is this a credit product?",
+            "response": "No, our focus is on optimizing your payment and FX execution efficiency."
+          }
+        ]
+      },
+      "gates": {
+        "account_researched": true,
+        "commercial_dossier_available": true,
+        "campaign_candidate": true,
+        "campaign_generated": true,
+        "campaign_schema_valid": true,
+        "financial_eligibility_verified": false,
+        "buyer_verified": false,
+        "claims_verified": false,
+        "human_approval": false,
+        "outreach_approved": false
+      },
+      "review_flags": [],
+      "validation_errors": [],
+      "outreach_approved": false
+    },
+    {
+      "ticker": "8341",
+      "company": "Aeso Holding",
+      "cluster": "ap",
+      "product": "ar",
+      "priority": "Explore opportunity",
+      "score": 20,
+      "status": "Draft review required",
+      "personas": [
+        "CFO",
+        "Financial Controller",
+        "Credit Control Manager",
+        "Head of Accounts Receivable"
+      ],
+      "strategy": {
+        "executive_summary": "Targeting the Company Secretary to discuss AR management efficiency in the context of project-based revenue.",
+        "why_this_account": "Significant AR balances relative to total revenue suggest a high volume of project-related billing.",
+        "why_this_product": "Aspire's AR tools can assist in tracking and reconciling project payments.",
+        "why_now": "No timely trigger; outreach is exploratory.",
+        "pain_hypothesis": "High reliance on project-based revenue and significant AR balances may lead to cash flow management challenges."
+      },
+      "intelligence": {
+        "signal_classification": "ongoing_context",
+        "observed_fact": "Aeso Holding maintains significant accounts receivable balances of HK$18.6 million as of September 2026.",
+        "economic_hypothesis": "Managing project-based receivables alongside a lean finance team may create friction in cash visibility and reconciliation cycles.",
+        "economic_lever": "cash visibility",
+        "buyer_persona": "Company Secretary",
+        "buyer_objective": "Streamline financial reporting and internal control oversight.",
+        "diagnostic_offer": "Workflow mapping of receivables reconciliation",
+        "offer_deliverable": "A side-by-side comparison of current manual reconciliation steps versus automated tracking capabilities.",
+        "qualification_threshold": "Verification of current AR volume and manual processing time per project.",
+        "timing_rationale": "No specific time-bound trigger exists; outreach is based on the ongoing nature of project-based revenue management."
+      },
+      "evidence": {
+        "references": [
+          "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1127/2026112701677.pdf"
+        ],
+        "primary_source": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1127/2026112701677.pdf",
+        "primary_quote": "As at 30 September 2026, bank deposits, accounts receivable and a life insurance policy of approximately HK$0.9 million, HK$18.6 million and HK$23.9 million, respectively",
+        "claims": [
+          {
+            "claim": "The company has significant accounts receivable balances.",
+            "quote": "As at 30 September 2026, bank deposits, accounts receivable and a life insurance policy of approximately HK$0.9 million, HK$18.6 million and HK$23.9 million, respectively",
+            "source": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1127/2026112701677.pdf"
+          }
+        ],
+        "quality": {
+          "primary_quote_matched": true,
+          "distinct_email_bodies": true,
+          "distinct_touch_objectives": true,
+          "generic_opening_detected": false,
+          "registered_claims": 1,
+          "matched_claim_quotes": 1,
+          "source_records_detected": 12
+        }
+      },
+      "campaign": {
+        "emails": [
+          {
+            "day": 1,
+            "subject": "Managing project receivables at Aeso Holding",
+            "body": "Hi [First Name], I noticed Aeso Holding’s recent reporting shows significant accounts receivable balances as of September 2026. Given the project-based nature of your fitting-out work, I am curious how your team currently manages the reconciliation of these payments. Are you finding that tracking incoming project funds requires significant manual oversight from your finance team? [Sender]"
+          },
+          {
+            "day": 4,
+            "subject": "Re: Managing project receivables at Aeso Holding",
+            "body": "Hi [First Name], following up on my previous note. Beyond the tracking process, I am interested in how you view cash visibility across your various project sites. Does your current setup provide real-time updates on which project payments are outstanding, or is this typically a month-end manual task? [Sender]"
+          },
+          {
+            "day": 8,
+            "subject": "Workflow diagnostic for Aeso Holding",
+            "body": "Hi [First Name], I work with finance teams to simplify how they handle project-based receivables. I would be happy to offer a brief diagnostic to map out your current AR approval workflow against standard industry practices. This could help identify where manual bottlenecks might be occurring. Would you be open to a quick review of your current process? [Sender]"
+          },
+          {
+            "day": 14,
+            "subject": "Checking in",
+            "body": "Hi [First Name], I understand this may not be a priority for your team right now. I will step back for now, but please feel free to reach out if you would like to explore how to streamline your AR reconciliation process in the future. Best regards, [Sender]"
+          }
+        ],
+        "linkedin": [
+          {
+            "type": "connection",
+            "message": "Hi [First Name], I follow Aeso Holding's work in the HK construction sector. I'm interested in how your team manages project-based AR reconciliation. Would be great to connect."
+          },
+          {
+            "type": "follow_up_1",
+            "message": "Thanks for connecting. I'm curious if your team has found efficient ways to track project-based receivables given the current market pace?"
+          },
+          {
+            "type": "follow_up_2",
+            "message": "Hi [First Name], I've put together a brief workflow diagnostic for AR reconciliation. Would you be open to seeing if it aligns with your current processes?"
+          }
+        ],
+        "cold_call": {
+          "opening": "Hi [First Name], I am calling from Aspire regarding your project-based receivables management.",
+          "qualification_question": "How does your team currently handle the reconciliation of payments across multiple project sites?",
+          "meeting_ask": "Would you be open to a brief diagnostic to compare your current workflow with standard industry practices?"
+        },
+        "questions": [
+          "What is the current process for tracking and collecting payments from major project customers?",
+          "How does the finance team currently manage the reconciliation of payments to subcontractors across different project sites?",
+          "Do you currently make payments to suppliers or receive funds in currencies other than HKD or USD?",
+          "How are employee expenses and project-related site costs currently managed and reimbursed?",
+          "Who is primarily responsible for overseeing the AR reconciliation process at Aeso Holding?"
+        ],
+        "objections": [
+          {
+            "objection": "We are happy with our current process.",
+            "response": "That is fair. Many firms find their current process works well until project volume scales. If you ever want a second opinion on your workflow, I am here."
+          },
+          {
+            "objection": "We don't have time for a call.",
+            "response": "I understand. Would you prefer I send over a brief summary of how we help teams map their AR workflows instead?"
+          },
+          {
+            "objection": "We don't use external fintech tools.",
+            "response": "I appreciate the transparency. Our goal is to support your existing systems rather than replace them. If that changes, I would be happy to share more."
+          }
+        ]
+      },
+      "gates": {
+        "account_researched": true,
+        "commercial_dossier_available": true,
+        "campaign_candidate": true,
+        "campaign_generated": true,
+        "campaign_schema_valid": true,
+        "financial_eligibility_verified": false,
+        "buyer_verified": false,
+        "claims_verified": false,
+        "human_approval": false,
+        "outreach_approved": false
+      },
+      "review_flags": [],
+      "validation_errors": [],
+      "outreach_approved": false
+    },
+    {
+      "ticker": "1737",
+      "company": "A & S Group (Holdings)",
+      "cluster": "ar",
+      "product": null,
+      "priority": "Research backlog",
+      "score": 0,
+      "status": "Research backlog",
+      "personas": [],
+      "strategy": {
+        "executive_summary": "",
+        "why_this_account": "",
+        "why_this_product": "",
+        "why_now": "",
+        "pain_hypothesis": ""
+      },
+      "intelligence": {
+        "signal_classification": "",
+        "observed_fact": "",
+        "economic_hypothesis": "",
+        "economic_lever": "",
+        "buyer_persona": "",
+        "buyer_objective": "",
+        "diagnostic_offer": "",
+        "offer_deliverable": "",
+        "qualification_threshold": "",
+        "timing_rationale": ""
+      },
+      "evidence": {
+        "references": [],
+        "primary_source": null,
+        "primary_quote": "",
+        "claims": [],
+        "quality": {}
+      },
+      "campaign": {
+        "emails": [],
+        "linkedin": [],
+        "cold_call": {},
+        "questions": [],
+        "objections": []
+      },
+      "gates": {
+        "account_researched": true,
+        "commercial_dossier_available": true,
+        "campaign_candidate": false,
+        "campaign_generated": false,
+        "campaign_schema_valid": false,
+        "financial_eligibility_verified": false,
+        "buyer_verified": false,
+        "claims_verified": false,
+        "human_approval": false,
+        "outreach_approved": false
+      },
+      "review_flags": [],
+      "validation_errors": [],
+      "outreach_approved": false
+    },
+    {
+      "ticker": "2230",
+      "company": "Medialink Group",
+      "cluster": "ar",
+      "product": "fx",
+      "priority": "Priority discovery",
+      "score": 30,
+      "status": "Draft review required",
+      "personas": [
+        "CFO",
+        "Treasury Manager",
+        "Finance Director",
+        "Financial Controller"
+      ],
+      "strategy": {
+        "executive_summary": "Targeting Medialink Group to address potential inefficiencies in cross-border FX management.",
+        "why_this_account": "High-volume multi-currency operations in media distribution.",
+        "why_this_product": "Aspire provides efficient multi-currency accounts and FX conversion.",
+        "why_now": "Ongoing operational need for cost-effective cross-border payments.",
+        "pain_hypothesis": "Exposure to multiple currencies without optimized routing may inflate transaction costs."
+      },
+      "intelligence": {
+        "signal_classification": "ongoing_context",
+        "observed_fact": "Medialink Group transacts in RMB, USD, TWD, and HKD without using financial instruments for hedging.",
+        "economic_hypothesis": "Multi-currency operations without formal hedging or optimized payment routing may lead to unnecessary FX conversion costs.",
+        "economic_lever": "transaction cost",
+        "buyer_persona": "CFO",
+        "buyer_objective": "Optimize cross-border payment efficiency and currency management.",
+        "diagnostic_offer": "FX corridor benchmarking",
+        "offer_deliverable": "Comparison of current FX conversion costs against market benchmarks for one major currency pair.",
+        "qualification_threshold": "Verification of monthly cross-border payment volume and current banking provider.",
+        "timing_rationale": "No specific trigger; ongoing operational efficiency is the primary driver."
+      },
+      "evidence": {
+        "references": [
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1127/2025112701838.pdf"
+        ],
+        "primary_source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1127/2025112701838.pdf",
+        "primary_quote": "The majority of the transactions, assets and liabilities of the Group was denominated in Renminbi, United States (“US”) dollars, New Taiwan dollars and Hong Kong dollars. During the Period under review, no financial instruments were used for hedging purpose",
+        "claims": [
+          {
+            "claim": "The company transacts in multiple currencies (RMB, USD, TWD, HKD) and does not currently use hedging instruments.",
+            "quote": "The majority of the transactions, assets and liabilities of the Group was denominated in Renminbi, United States (“US”) dollars, New Taiwan dollars and Hong Kong dollars. During the Period under review, no financial instruments were used for hedging purpose",
+            "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1127/2025112701838.pdf"
+          }
+        ],
+        "quality": {
+          "primary_quote_matched": true,
+          "distinct_email_bodies": true,
+          "distinct_touch_objectives": true,
+          "generic_opening_detected": false,
+          "registered_claims": 1,
+          "matched_claim_quotes": 1,
+          "source_records_detected": 7
+        }
+      },
+      "campaign": {
+        "emails": [
+          {
+            "day": 1,
+            "subject": "Medialink Group: Multi-currency payment efficiency",
+            "body": "Hi [First Name],\n\nI noticed Medialink Group manages significant operations across RMB, USD, TWD, and HKD. Given the complexity of these cross-border flows, how does your team currently approach optimizing FX conversion costs?\n\nI am [Sender] from Aspire. We assist finance teams in streamlining multi-currency payments to reduce friction. Would you be open to a brief discussion on how we support similar regional media firms?\n\nBest regards,\n[Sender]"
+          },
+          {
+            "day": 4,
+            "subject": "Re: Medialink Group: Multi-currency payment efficiency",
+            "body": "Hi [First Name],\n\nFollowing up on my previous note. For many finance leaders, the primary challenge with multi-currency operations is balancing speed with the hidden costs of international transfers.\n\nAre you satisfied with the current visibility and cost-efficiency of your cross-border payments, or is this an area you are looking to refine this quarter?\n\nBest,\n[Sender]"
+          },
+          {
+            "day": 8,
+            "subject": "Benchmarking FX costs for Medialink",
+            "body": "Hi [First Name],\n\nTo provide some practical value, I would be happy to offer a complimentary FX corridor benchmark. We can compare your current conversion rates for one of your primary currency pairs against current market benchmarks to see if there is room for optimization.\n\nThis is a low-friction way to assess your current setup. Would you be interested in seeing how this looks for your team?\n\nBest,\n[Sender]"
+          },
+          {
+            "day": 14,
+            "subject": "Closing the loop",
+            "body": "Hi [First Name],\n\nI understand you are likely busy with year-end priorities. I will stop reaching out for now, but I would welcome a conversation if you decide to review your FX or payment workflows in the future.\n\nShould you need any insights on regional payment trends, please feel free to reach out.\n\nBest regards,\n[Sender]"
+          }
+        ],
+        "linkedin": [
+          {
+            "type": "connection",
+            "message": "Hi [First Name], I follow Medialink's work in media distribution. I am exploring how finance teams manage multi-currency FX costs and would love to connect."
+          },
+          {
+            "type": "follow_up_1",
+            "message": "Thanks for connecting. I am curious—how does your team currently manage FX exposure across your key markets like TWD and RMB?"
+          },
+          {
+            "type": "follow_up_2",
+            "message": "Hi [First Name], if you are reviewing your treasury processes, I have a quick FX benchmark that might be useful for your team."
+          }
+        ],
+        "cold_call": {
+          "opening": "Hi [First Name], this is [Sender] from Aspire. I am calling because I noticed your multi-currency operations across the region.",
+          "qualification_question": "How are you currently handling FX conversion costs for your international royalty payments?",
+          "meeting_ask": "Would you be open to a 10-minute chat to see if our FX benchmarking could provide value to your team?"
+        },
+        "questions": [
+          "What is the approximate monthly volume of your cross-border payments?",
+          "Which banking partners or platforms do you currently use for your international FX conversions?",
+          "How does the finance team currently automate the reconciliation of royalty reports with actual payments to licensors?",
+          "Who is primarily responsible for managing your treasury and FX strategy at the group level?",
+          "Are you planning to review your current payment infrastructure within the next six months?"
+        ],
+        "objections": [
+          {
+            "objection": "We are happy with our current bank.",
+            "response": "That is common. Many of our clients keep their primary bank but use Aspire specifically to optimize FX costs on specific corridors."
+          },
+          {
+            "objection": "We don't have time right now.",
+            "response": "I understand. Would it be helpful if I sent over a brief overview of our FX benchmarking process for you to review when you have a moment?"
+          },
+          {
+            "objection": "Is this a hedging service?",
+            "response": "We focus on efficient spot FX and payment execution rather than complex hedging instruments. Does that align with your current needs?"
+          }
+        ]
+      },
+      "gates": {
+        "account_researched": true,
+        "commercial_dossier_available": true,
+        "campaign_candidate": true,
+        "campaign_generated": true,
+        "campaign_schema_valid": true,
+        "financial_eligibility_verified": false,
+        "buyer_verified": false,
+        "claims_verified": false,
+        "human_approval": false,
+        "outreach_approved": false
+      },
+      "review_flags": [
+        "Hedging language requires product review"
+      ],
+      "validation_errors": [],
+      "outreach_approved": false
+    },
+    {
+      "ticker": "1975",
+      "company": "Sun Hing Printing Holdings",
+      "cluster": "ar",
+      "product": "fx",
+      "priority": "Priority discovery",
+      "score": 30,
+      "status": "Draft review required",
+      "personas": [
+        "CFO",
+        "Treasury Manager",
+        "Finance Director",
+        "Financial Controller"
+      ],
+      "strategy": {
+        "executive_summary": "Targeting the CFO/Finance Director to discuss payment efficiency during the Indonesian expansion.",
+        "why_this_account": "Active regional expansion creates a natural inflection point for financial infrastructure review.",
+        "why_this_product": "Aspire's FX and payment capabilities align with the company's need to manage cross-border flows.",
+        "why_now": "The ongoing development of the Indonesian hub necessitates a review of payment and FX processes.",
+        "pain_hypothesis": "Increased complexity in cross-border payments may lead to manual processing delays and inefficient FX conversion."
+      },
+      "intelligence": {
+        "signal_classification": "ongoing_context",
+        "observed_fact": "Sun Hing Printing Holdings is expanding its manufacturing operations into Indonesia while maintaining RMB holdings for cross-border activities.",
+        "economic_hypothesis": "Expansion into new jurisdictions typically increases the complexity of cross-border payment flows and FX conversion requirements.",
+        "economic_lever": "processing time",
+        "buyer_persona": "CFO",
+        "buyer_objective": "Streamline cross-border liquidity and payment efficiency during regional expansion.",
+        "diagnostic_offer": "Workflow mapping",
+        "offer_deliverable": "A comparative review of one cross-border payment corridor or AP approval workflow.",
+        "qualification_threshold": "Verification of current FX volume and payment approval bottlenecks.",
+        "timing_rationale": "The ongoing expansion into Indonesia suggests a shift in operational payment requirements."
+      },
+      "evidence": {
+        "references": [
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0323/2026032300559_c.pdf"
+        ],
+        "primary_source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0323/2026032300559_c.pdf",
+        "primary_quote": "continued planning for an Indonesia manufacturing hub to enhance cost competitiveness and supply chain resilience.",
+        "claims": [
+          {
+            "claim": "The company holds RMB balances and requires conversion for cross-border operations.",
+            "quote": "the Group is permitted to exchange RMB for other currencies through banks authorised to conduct foreign exchange business.",
+            "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0323/2026032300559_c.pdf"
+          },
+          {
+            "claim": "The company is expanding its manufacturing footprint into Indonesia.",
+            "quote": "continued planning for an Indonesia manufacturing hub to enhance cost competitiveness and supply chain resilience.",
+            "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0323/2026032300559_c.pdf"
+          }
+        ],
+        "quality": {
+          "primary_quote_matched": true,
+          "distinct_email_bodies": true,
+          "distinct_touch_objectives": true,
+          "generic_opening_detected": false,
+          "registered_claims": 2,
+          "matched_claim_quotes": 2,
+          "source_records_detected": 13
+        }
+      },
+      "campaign": {
+        "emails": [
+          {
+            "day": 1,
+            "subject": "Cross-border payment infrastructure for Indonesia expansion",
+            "body": "Dear [First Name], I noticed Sun Hing Printing is expanding its manufacturing footprint into Indonesia. As you scale these cross-border operations, how are you currently managing the FX conversion and payment processing requirements between your RMB holdings and local currency needs? I am reaching out to see if you are interested in exploring how we support similar regional expansions with more efficient payment workflows. [Sender]"
+          },
+          {
+            "day": 4,
+            "subject": "Re: Cross-border payment infrastructure",
+            "body": "Dear [First Name], Following up on my previous note regarding your Indonesian expansion. Beyond FX, many firms find that managing cross-border payment processing times becomes a significant operational hurdle during regional growth. Are you currently satisfied with the speed and visibility of your international supplier payments? I would be happy to share how we approach these workflows if this is a priority for your team. [Sender]"
+          },
+          {
+            "day": 8,
+            "subject": "Diagnostic: Mapping your payment workflows",
+            "body": "Dear [First Name], To provide more context, we often work with finance teams to map out their existing AP approval and FX conversion workflows. We would be happy to offer a brief diagnostic to compare your current process against industry benchmarks for cross-border efficiency. Would you be open to a 10-minute review of one of your current payment corridors to see if there is room for optimization? [Sender]"
+          },
+          {
+            "day": 14,
+            "subject": "Sun Hing Printing / Aspire",
+            "body": "Dear [First Name], I understand that scaling a new manufacturing hub is a significant undertaking. I will step back for now, but I would welcome the opportunity to connect if your team decides to review your financial infrastructure later this year. Please feel free to reach out if you would like to discuss how we support cross-border payment efficiency. Best regards, [Sender]"
+          }
+        ],
+        "linkedin": [
+          {
+            "type": "connection",
+            "message": "Hi [First Name], following Sun Hing Printing's expansion into Indonesia. I work with finance teams on cross-border payment efficiency and would love to connect."
+          },
+          {
+            "type": "follow_up_1",
+            "message": "Thanks for connecting. Are you currently reviewing your payment infrastructure as part of the Indonesian expansion?"
+          },
+          {
+            "type": "follow_up_2",
+            "message": "I've shared some thoughts on payment workflows via email—would you be open to a brief diagnostic of your current process?"
+          }
+        ],
+        "cold_call": {
+          "opening": "Hi [First Name], I am calling regarding your recent expansion into Indonesia.",
+          "qualification_question": "How are you currently managing the FX and payment complexity associated with your new Indonesian operations?",
+          "meeting_ask": "Would you be open to a brief diagnostic of your current payment workflow?"
+        },
+        "questions": [
+          "How does the company currently manage the FX risk and conversion costs associated with its Indonesian expansion and RMB holdings?",
+          "What systems are currently used to track and reconcile incoming payments from international customers?",
+          "How does the current procurement team manage supplier payment approvals across the Hong Kong and Indonesia operations?",
+          "Who is primarily responsible for overseeing the treasury and payment infrastructure for the new Indonesian hub?",
+          "What is the current timeline for finalizing the payment and banking setup for the Indonesian manufacturing facility?"
+        ],
+        "objections": [
+          {
+            "objection": "We are happy with our current bank.",
+            "response": "That is common. Many of our clients keep their existing banks but use us to streamline specific cross-border workflows."
+          },
+          {
+            "objection": "We are too busy with the expansion.",
+            "response": "I understand. That is exactly why we offer a quick diagnostic—to see if we can save you time on payment processing."
+          },
+          {
+            "objection": "We don't have a need for new tools.",
+            "response": "Fair enough. If your payment needs evolve as the Indonesia hub grows, I would be happy to provide a benchmark."
+          }
+        ]
+      },
+      "gates": {
+        "account_researched": true,
+        "commercial_dossier_available": true,
+        "campaign_candidate": true,
+        "campaign_generated": true,
+        "campaign_schema_valid": true,
+        "financial_eligibility_verified": false,
+        "buyer_verified": false,
+        "claims_verified": false,
+        "human_approval": false,
+        "outreach_approved": false
+      },
+      "review_flags": [],
+      "validation_errors": [],
+      "outreach_approved": false
+    },
+    {
+      "ticker": "1978",
+      "company": "LH Group",
+      "cluster": "spend",
+      "product": null,
+      "priority": "Research backlog",
+      "score": 0,
+      "status": "Research backlog",
+      "personas": [],
+      "strategy": {
+        "executive_summary": "",
+        "why_this_account": "",
+        "why_this_product": "",
+        "why_now": "",
+        "pain_hypothesis": ""
+      },
+      "intelligence": {
+        "signal_classification": "",
+        "observed_fact": "",
+        "economic_hypothesis": "",
+        "economic_lever": "",
+        "buyer_persona": "",
+        "buyer_objective": "",
+        "diagnostic_offer": "",
+        "offer_deliverable": "",
+        "qualification_threshold": "",
+        "timing_rationale": ""
+      },
+      "evidence": {
+        "references": [],
+        "primary_source": null,
+        "primary_quote": "",
+        "claims": [],
+        "quality": {}
+      },
+      "campaign": {
+        "emails": [],
+        "linkedin": [],
+        "cold_call": {},
+        "questions": [],
+        "objections": []
+      },
+      "gates": {
+        "account_researched": true,
+        "commercial_dossier_available": true,
+        "campaign_candidate": false,
+        "campaign_generated": false,
+        "campaign_schema_valid": false,
+        "financial_eligibility_verified": false,
+        "buyer_verified": false,
+        "claims_verified": false,
+        "human_approval": false,
+        "outreach_approved": false
+      },
+      "review_flags": [],
+      "validation_errors": [],
+      "outreach_approved": false
+    },
+    {
+      "ticker": "8532",
+      "company": "Polyfair Holdings",
+      "cluster": "ap",
+      "product": "ap",
+      "priority": "Priority discovery",
+      "score": 30,
+      "status": "Draft review required",
+      "personas": [
+        "CFO",
+        "Financial Controller",
+        "Head of Accounts Payable",
+        "Procurement Director"
+      ],
+      "strategy": {
+        "executive_summary": "Targeting the finance leadership at Polyfair Holdings to discuss AP process efficiency amidst their ongoing liability restructuring.",
+        "why_this_account": "The company is currently navigating complex subcontractor payment negotiations, creating a need for precise financial control.",
+        "why_this_product": "Aspire's AP solution provides visibility and control over complex payment workflows.",
+        "why_now": "Ongoing restructuring requires high-precision management of payment terms.",
+        "pain_hypothesis": "Manual reconciliation of restructured payment plans may be creating operational friction and visibility challenges."
+      },
+      "intelligence": {
+        "signal_classification": "ongoing_context",
+        "observed_fact": "The company is actively restructuring liabilities and managing complex payment terms with subcontractors.",
+        "economic_hypothesis": "Managing restructured payment plans manually often leads to reconciliation errors and visibility gaps; centralizing these workflows can improve accuracy and control.",
+        "economic_lever": "financial control",
+        "buyer_persona": "Financial Controller",
+        "buyer_objective": "Streamline complex subcontractor payment reconciliations.",
+        "diagnostic_offer": "Workflow mapping",
+        "offer_deliverable": "A review of one AP approval workflow to identify potential bottlenecks in managing restructured payment terms.",
+        "qualification_threshold": "Verification of current AP software stack and volume of active subcontractor agreements.",
+        "timing_rationale": "Ongoing restructuring efforts suggest a high sensitivity to payment precision and operational efficiency."
+      },
+      "evidence": {
+        "references": [
+          "https://www1.hkexnews.hk/listedco/listconews/gem/2025/1103/2025110303744.pdf"
+        ],
+        "primary_source": "https://www1.hkexnews.hk/listedco/listconews/gem/2025/1103/2025110303744.pdf",
+        "primary_quote": "The Company will continue to negotiate (i) with the bank for the loan extension and repayment scheme; (ii) with the subcontractors for reducing the payment amounts and payment terms",
+        "claims": [
+          {
+            "claim": "The company is actively restructuring liabilities and managing complex payment terms with subcontractors.",
+            "quote": "The Company will continue to negotiate (i) with the bank for the loan extension and repayment scheme; (ii) with the subcontractors for reducing the payment amounts and payment terms",
+            "source": "https://www1.hkexnews.hk/listedco/listconews/gem/2025/1103/2025110303744.pdf"
+          }
+        ],
+        "quality": {
+          "primary_quote_matched": true,
+          "distinct_email_bodies": true,
+          "distinct_touch_objectives": true,
+          "generic_opening_detected": false,
+          "registered_claims": 1,
+          "matched_claim_quotes": 1,
+          "source_records_detected": 12
+        }
+      },
+      "campaign": {
+        "emails": [
+          {
+            "day": 1,
+            "subject": "Managing subcontractor payment terms at Polyfair",
+            "body": "Hi [First Name], I noticed that Polyfair is navigating complex negotiations regarding subcontractor payment terms. For finance teams managing these restructured schedules, maintaining visibility and accuracy in payment reconciliation is often a significant challenge. How is your team currently tracking these specific payment plans to ensure alignment with your broader financial objectives? I would be interested to hear how you are managing these workflows. Best, [Sender]"
+          },
+          {
+            "day": 4,
+            "subject": "Visibility into AP workflows",
+            "body": "Hi [First Name], following up on my previous note. Beyond the initial negotiation of payment terms, the ongoing management of these obligations often requires high levels of financial control to avoid reconciliation errors. Does your current AP process provide the real-time visibility needed to monitor these restructured payments effectively? I am curious if you have identified any bottlenecks in your current approval cycles. Best, [Sender]"
+          },
+          {
+            "day": 8,
+            "subject": "Diagnostic: AP workflow mapping",
+            "body": "Hi [First Name], I am reaching out to offer a brief diagnostic of your current AP approval workflow. We help finance teams map their existing processes to identify potential efficiencies in managing complex subcontractor payments. This is a low-friction way to see where your current setup might be improved. Would you be open to a 10-minute review of one of your current approval workflows to see if this aligns with your needs? Best, [Sender]"
+          },
+          {
+            "day": 14,
+            "subject": "Checking in",
+            "body": "Hi [First Name], I understand that your team is likely focused on high-priority restructuring initiatives. I will step back for now, but I remain available if you would like to discuss how other firms in the construction sector are optimizing their AP processes. Please feel free to reach out if you have questions about our approach to payment control. Best, [Sender]"
+          }
+        ],
+        "linkedin": [
+          {
+            "type": "connection",
+            "message": "Hi [First Name], I follow Polyfair's work in façade engineering. I am interested in how your finance team manages complex subcontractor payment reconciliations during restructuring. Best, [Sender]"
+          },
+          {
+            "type": "follow_up_1",
+            "message": "Thanks for connecting. I am curious—how are you currently handling the reconciliation of restructured payment plans for your subcontractors?"
+          },
+          {
+            "type": "follow_up_2",
+            "message": "I know you are busy, but if you are looking to optimize your AP approval workflows, I would be happy to share some observations on how we support similar teams."
+          }
+        ],
+        "cold_call": {
+          "opening": "Hi [First Name], this is [Sender] from Aspire. I am calling because I have been following Polyfair's recent work on restructuring subcontractor liabilities.",
+          "qualification_question": "How is the finance team currently managing the reconciliation of these restructured subcontractor payment plans?",
+          "meeting_ask": "Would you be open to a brief diagnostic session to map your current AP approval workflow?"
+        },
+        "questions": [
+          "How is the finance team currently managing the reconciliation of restructured subcontractor payment plans?",
+          "What is the current monthly volume of subcontractor payments being processed?",
+          "Which systems are currently in place to manage your AP approval workflows?",
+          "Who is primarily responsible for the final authorization of subcontractor payments?",
+          "What is the current timeline for finalizing your ongoing liability restructuring?"
+        ],
+        "objections": [
+          {
+            "objection": "We are too busy with restructuring.",
+            "response": "I understand. Our diagnostic is designed to be low-friction and is specifically intended to help teams like yours gain better control during these busy periods."
+          },
+          {
+            "objection": "We are happy with our current process.",
+            "response": "That is fair. Many teams feel the same until they see how a more automated workflow can reduce manual reconciliation time. Would you be open to a quick comparison?"
+          },
+          {
+            "objection": "We don't have budget for new tools.",
+            "response": "I understand. My goal is to share insights on process efficiency that may help you gain better control over your existing workflows, regardless of tool adoption."
+          }
+        ]
+      },
+      "gates": {
+        "account_researched": true,
+        "commercial_dossier_available": true,
+        "campaign_candidate": true,
+        "campaign_generated": true,
+        "campaign_schema_valid": true,
+        "financial_eligibility_verified": false,
+        "buyer_verified": false,
+        "claims_verified": false,
+        "human_approval": false,
+        "outreach_approved": false
+      },
+      "review_flags": [],
+      "validation_errors": [],
+      "outreach_approved": false
+    },
+    {
+      "ticker": "1105",
+      "company": "Sing Tao News Corporation",
+      "cluster": "ar",
+      "product": "fx",
+      "priority": "Priority discovery",
+      "score": 30,
+      "status": "Draft review required",
+      "personas": [
+        "CFO",
+        "Treasury Manager",
+        "Finance Director",
+        "Financial Controller"
+      ],
+      "strategy": {
+        "executive_summary": "Targeting the CFO/Treasury function to address cross-border payment inefficiencies inherent in a global media operation.",
+        "why_this_account": "Significant global footprint requires frequent international capital movement.",
+        "why_this_product": "Aspire provides a streamlined platform for cross-border payments and FX management.",
+        "why_now": "Ongoing operational scale justifies a review of payment cost structures.",
+        "pain_hypothesis": "Manual or high-cost FX processes may be impacting the bottom line of international operations."
+      },
+      "intelligence": {
+        "signal_classification": "ongoing_context",
+        "observed_fact": "Sing Tao News Corporation operates a global network across Hong Kong, mainland China, North America, and Europe.",
+        "economic_hypothesis": "Global operations across multiple jurisdictions likely introduce complexity in managing cross-border transaction costs and FX exposure.",
+        "economic_lever": "transaction cost",
+        "buyer_persona": "CFO",
+        "buyer_objective": "Optimize cross-border payment efficiency and reduce FX friction.",
+        "diagnostic_offer": "FX corridor benchmarking",
+        "offer_deliverable": "Comparison of current FX execution costs against standard market benchmarks for one major currency pair.",
+        "qualification_threshold": "Verification of current international payment volume and existing banking relationships.",
+        "timing_rationale": "No specific timely trigger exists; outreach is based on the ongoing scale of global operations."
+      },
+      "evidence": {
+        "references": [
+          "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801533.pdf"
+        ],
+        "primary_source": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801533.pdf",
+        "primary_quote": "fully integrating its global operations network across Hong Kong, mainland China, North America and Europe",
+        "claims": [
+          {
+            "claim": "The company operates across Hong Kong, mainland China, North America, and Europe.",
+            "quote": "fully integrating its global operations network across Hong Kong, mainland China, North America and Europe",
+            "source": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801533.pdf"
+          }
+        ],
+        "quality": {
+          "primary_quote_matched": true,
+          "distinct_email_bodies": true,
+          "distinct_touch_objectives": true,
+          "generic_opening_detected": false,
+          "registered_claims": 1,
+          "matched_claim_quotes": 1,
+          "source_records_detected": 15
+        }
+      },
+      "campaign": {
+        "emails": [
+          {
+            "day": 1,
+            "subject": "Global operations at Sing Tao News",
+            "body": "Hi [First Name], as Sing Tao News continues to integrate its global operations across Hong Kong, North America, and Europe, managing cross-border payments often becomes a significant operational focus. I am curious how your team currently manages the FX risk and transaction costs associated with these international flows? I would appreciate the opportunity to share how we support similar global media organizations in streamlining these processes. Would you be open to a brief conversation on your current approach? Best, [Sender]"
+          },
+          {
+            "day": 4,
+            "subject": "Re: Global operations at Sing Tao News",
+            "body": "Hi [First Name], following up on my previous note. Beyond the immediate transaction costs, many finance leaders we work with find that the time spent on manual reconciliation for international payments creates an additional layer of administrative burden. Does your current treasury setup allow for real-time visibility into these cross-border movements, or is it a manual process for your team? I would be happy to share some observations on how others are consolidating this visibility. Best, [Sender]"
+          },
+          {
+            "day": 8,
+            "subject": "Benchmarking FX costs",
+            "body": "Hi [First Name], I understand your time is valuable. To make this more practical, I would like to offer a simple FX corridor diagnostic. We can compare your current execution costs against standard benchmarks for one of your primary currency pairs to see if there is room for optimization. This is a straightforward way to evaluate if our platform aligns with your current needs. Would you be interested in seeing a sample of this analysis? Best, [Sender]"
+          },
+          {
+            "day": 14,
+            "subject": "Sing Tao News / Aspire",
+            "body": "Hi [First Name], I am checking in one last time regarding our potential support for your global payment operations. I understand that priorities shift, and I do not want to be a distraction. If this is not a current focus for your team, I will step back for now. Should your requirements change, please feel free to reach out. Best, [Sender]"
+          }
+        ],
+        "linkedin": [
+          {
+            "type": "connection",
+            "message": "Hi [First Name], I follow Sing Tao's global expansion with interest. I am reaching out to connect with finance leaders managing cross-border payment complexity. Best, [Sender]"
+          },
+          {
+            "type": "follow_up_1",
+            "message": "Thanks for connecting. I am curious how your team manages FX costs across your international operations. Would you be open to a brief diagnostic on your current corridors?"
+          },
+          {
+            "type": "follow_up_2",
+            "message": "Hi [First Name], just following up. If you are open to it, I can share a quick benchmark of your current FX corridors to see if there is a more efficient path for your international payments."
+          }
+        ],
+        "cold_call": {
+          "opening": "Hi [First Name], this is [Sender] from Aspire. I am calling because I noticed Sing Tao's global footprint and wanted to discuss how you are currently handling cross-border FX.",
+          "qualification_question": "How does your team currently manage the FX risk and costs associated with your international media operations?",
+          "meeting_ask": "Would you be open to a 10-minute chat to see if our FX corridor diagnostic could provide value to your current process?"
+        },
+        "questions": [
+          "How does the company currently manage the FX risk and cross-border payment costs associated with your global media operations?",
+          "What is the approximate monthly volume of international payments processed across your global offices?",
+          "Which banking partners or platforms are you currently using for your international FX requirements?",
+          "Who is primarily responsible for the approval and execution of these cross-border payments within the finance team?",
+          "Are there any upcoming initiatives or timelines for reviewing your current financial technology stack?"
+        ],
+        "objections": [
+          {
+            "objection": "We are happy with our current bank.",
+            "response": "That is common. Many of our clients keep their primary bank but use us for specific corridors where we offer better transparency or speed."
+          },
+          {
+            "objection": "We do not have time for a call.",
+            "response": "I understand. Would you prefer I send over a brief summary of our FX diagnostic approach so you can review it when you have a moment?"
+          },
+          {
+            "objection": "Is this a free service?",
+            "response": "The diagnostic is a complimentary assessment to help you evaluate potential efficiency gains. It is provided at no cost to help us determine if we are a fit."
+          }
+        ]
+      },
+      "gates": {
+        "account_researched": true,
+        "commercial_dossier_available": true,
+        "campaign_candidate": true,
+        "campaign_generated": true,
+        "campaign_schema_valid": true,
+        "financial_eligibility_verified": false,
+        "buyer_verified": false,
+        "claims_verified": false,
+        "human_approval": false,
+        "outreach_approved": false
+      },
+      "review_flags": [],
+      "validation_errors": [],
+      "outreach_approved": false
+    },
+    {
+      "ticker": "0595",
+      "company": "AV Concept Holdings",
+      "cluster": "fx",
+      "product": null,
+      "priority": "Research backlog",
+      "score": 0,
+      "status": "Research backlog",
+      "personas": [],
+      "strategy": {
+        "executive_summary": "",
+        "why_this_account": "",
+        "why_this_product": "",
+        "why_now": "",
+        "pain_hypothesis": ""
+      },
+      "intelligence": {
+        "signal_classification": "",
+        "observed_fact": "",
+        "economic_hypothesis": "",
+        "economic_lever": "",
+        "buyer_persona": "",
+        "buyer_objective": "",
+        "diagnostic_offer": "",
+        "offer_deliverable": "",
+        "qualification_threshold": "",
+        "timing_rationale": ""
+      },
+      "evidence": {
+        "references": [],
+        "primary_source": null,
+        "primary_quote": "",
+        "claims": [],
+        "quality": {}
+      },
+      "campaign": {
+        "emails": [],
+        "linkedin": [],
+        "cold_call": {},
+        "questions": [],
+        "objections": []
+      },
+      "gates": {
+        "account_researched": true,
+        "commercial_dossier_available": false,
+        "campaign_candidate": false,
+        "campaign_generated": false,
+        "campaign_schema_valid": false,
+        "financial_eligibility_verified": false,
+        "buyer_verified": false,
+        "claims_verified": false,
+        "human_approval": false,
+        "outreach_approved": false
+      },
+      "review_flags": [],
+      "validation_errors": [],
+      "outreach_approved": false
+    },
+    {
+      "ticker": "8042",
+      "company": "KOS International Talent Group",
+      "cluster": "spend",
+      "product": "fx",
+      "priority": "Explore opportunity",
+      "score": 20,
+      "status": "Draft review required",
+      "personas": [
+        "CFO",
+        "Treasury Manager",
+        "Finance Director",
+        "Financial Controller"
+      ],
+      "strategy": {
+        "executive_summary": "Targeting the CFO/Finance Director to discuss payment infrastructure as the firm scales regionally.",
+        "why_this_account": "Publicly stated regional expansion strategy into Mainland China and Singapore.",
+        "why_this_product": "Aspire provides cross-border payment capabilities relevant to multi-regional payroll and secondment operations.",
+        "why_now": "Ongoing regional growth requires robust financial infrastructure to maintain operational efficiency.",
+        "pain_hypothesis": "Regional expansion may introduce friction in cross-border payments and currency management."
+      },
+      "intelligence": {
+        "signal_classification": "ongoing_context",
+        "observed_fact": "KOS International Talent Group is expanding its footprint in Mainland China and Southeast Asia.",
+        "economic_hypothesis": "Regional expansion increases the complexity of cross-border payment flows, potentially impacting transaction costs and cash visibility.",
+        "economic_lever": "transaction cost",
+        "buyer_persona": "CFO",
+        "buyer_objective": "Optimize cross-border payment efficiency during regional scaling.",
+        "diagnostic_offer": "FX corridor benchmarking",
+        "offer_deliverable": "Comparison of current versus market-standard FX rates for one primary corridor.",
+        "qualification_threshold": "Verified cross-border payment volume exceeding HKD 1M per month.",
+        "timing_rationale": "Ongoing regional expansion necessitates review of cross-border financial infrastructure."
+      },
+      "evidence": {
+        "references": [
+          "https://www1.hkexnews.hk/listedco/listconews/gem/2026/0821/2026082101993.pdf"
+        ],
+        "primary_source": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/0821/2026082101993.pdf",
+        "primary_quote": "we are expanding our footprint in other regions of China as well as Southeast Asia in the future.",
+        "claims": [
+          {
+            "claim": "The company is expanding its footprint in Mainland China and Southeast Asia.",
+            "quote": "we are expanding our footprint in other regions of China as well as Southeast Asia in the future.",
+            "source": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/0821/2026082101993.pdf"
+          }
+        ],
+        "quality": {
+          "primary_quote_matched": true,
+          "distinct_email_bodies": true,
+          "distinct_touch_objectives": true,
+          "generic_opening_detected": false,
+          "registered_claims": 1,
+          "matched_claim_quotes": 1,
+          "source_records_detected": 10
+        }
+      },
+      "campaign": {
+        "emails": [
+          {
+            "day": 1,
+            "subject": "Cross-border payment efficiency for KOS International",
+            "body": "Hi [First Name], I noticed KOS International is actively expanding its footprint across Mainland China and Southeast Asia. As you scale these regional operations, how are you currently managing the complexity of cross-border payments and potential currency fluctuations? I am [Sender] from Aspire, and we work with firms to streamline these regional payment flows. Would you be open to a brief exchange on how your team is navigating these cross-border requirements?"
+          },
+          {
+            "day": 4,
+            "subject": "Managing regional currency flows",
+            "body": "Hi [First Name], following up on my previous note. As your operations grow in Singapore and China, the impact of currency volatility on your bottom line can become more pronounced. Many finance leaders we speak with look for ways to gain better visibility into these costs as they scale. Are you currently satisfied with the transparency and speed of your existing cross-border payment processes?"
+          },
+          {
+            "day": 8,
+            "subject": "Benchmarking FX corridors",
+            "body": "Hi [First Name], to help you evaluate your current setup, I can offer a diagnostic benchmark of one of your primary FX corridors. We can compare your current execution against market standards to see if there is room for improved efficiency. This is a low-friction way to assess your current infrastructure. Would you be interested in reviewing a sample corridor analysis?"
+          },
+          {
+            "day": 14,
+            "subject": "KOS International / Aspire",
+            "body": "Hi [First Name], I am checking in one last time to see if you are currently reviewing your cross-border payment processes. I understand your priorities may be elsewhere, so I will step back for now. If you decide to look into optimizing your regional payment infrastructure in the future, please feel free to reach out. Best regards, [Sender]."
+          }
+        ],
+        "linkedin": [
+          {
+            "type": "connection",
+            "message": "Hi [First Name], I follow KOS International's regional expansion into China and SE Asia. I'd like to connect to share insights on streamlining cross-border payment flows for growing firms."
+          },
+          {
+            "type": "follow_up_1",
+            "message": "Thanks for connecting. As you scale regionally, how are you managing cross-border payment complexity?"
+          },
+          {
+            "type": "follow_up_2",
+            "message": "Would you be open to a quick benchmark of one of your FX corridors to see how your current rates compare?"
+          }
+        ],
+        "cold_call": {
+          "opening": "Hi [First Name], this is [Sender] from Aspire. I'm calling because I saw KOS International is expanding its footprint in China and Southeast Asia.",
+          "qualification_question": "How are you currently managing the cross-border payment volume associated with your regional growth?",
+          "meeting_ask": "Would you be open to a 10-minute conversation to see if our payment infrastructure could improve your current process?"
+        },
+        "questions": [
+          "As you expand your footprint in Southeast Asia and Mainland China, how are you managing cross-border payments and potential currency fluctuations?",
+          "What is your current monthly transaction volume for cross-border payments?",
+          "Which banking partners or platforms are you currently using for your regional payment processing?",
+          "Who is primarily responsible for overseeing the treasury and payment approval workflows at KOS?",
+          "Are you planning any changes to your financial software stack in the next two quarters?"
+        ],
+        "objections": [
+          {
+            "objection": "We are happy with our current bank.",
+            "response": "That is common. Many firms keep their bank for core services but use us to optimize specific high-volume corridors."
+          },
+          {
+            "objection": "We don't have significant FX exposure.",
+            "response": "Understood. As you continue your expansion, would you be open to a benchmark to ensure your current costs remain competitive?"
+          },
+          {
+            "objection": "We are too busy right now.",
+            "response": "I understand. I will follow up in a few weeks to see if your priorities have shifted."
+          }
+        ]
+      },
+      "gates": {
+        "account_researched": true,
+        "commercial_dossier_available": true,
+        "campaign_candidate": true,
+        "campaign_generated": true,
+        "campaign_schema_valid": true,
+        "financial_eligibility_verified": false,
+        "buyer_verified": false,
+        "claims_verified": false,
+        "human_approval": false,
+        "outreach_approved": false
+      },
+      "review_flags": [],
+      "validation_errors": [],
+      "outreach_approved": false
+    },
+    {
+      "ticker": "1830",
+      "company": "Perfect Medical Health Management",
+      "cluster": "spend",
+      "product": null,
+      "priority": "Research backlog",
+      "score": 0,
+      "status": "Research backlog",
+      "personas": [],
+      "strategy": {
+        "executive_summary": "",
+        "why_this_account": "",
+        "why_this_product": "",
+        "why_now": "",
+        "pain_hypothesis": ""
+      },
+      "intelligence": {
+        "signal_classification": "",
+        "observed_fact": "",
+        "economic_hypothesis": "",
+        "economic_lever": "",
+        "buyer_persona": "",
+        "buyer_objective": "",
+        "diagnostic_offer": "",
+        "offer_deliverable": "",
+        "qualification_threshold": "",
+        "timing_rationale": ""
+      },
+      "evidence": {
+        "references": [],
+        "primary_source": null,
+        "primary_quote": "",
+        "claims": [],
+        "quality": {}
+      },
+      "campaign": {
+        "emails": [],
+        "linkedin": [],
+        "cold_call": {},
+        "questions": [],
+        "objections": []
+      },
+      "gates": {
+        "account_researched": true,
+        "commercial_dossier_available": true,
+        "campaign_candidate": false,
+        "campaign_generated": false,
+        "campaign_schema_valid": false,
+        "financial_eligibility_verified": false,
+        "buyer_verified": false,
+        "claims_verified": false,
+        "human_approval": false,
+        "outreach_approved": false
+      },
+      "review_flags": [],
+      "validation_errors": [],
+      "outreach_approved": false
+    },
+    {
+      "ticker": "0483",
+      "company": "Bauhaus International (Holdings)",
+      "cluster": "spend",
+      "product": null,
+      "priority": "Research backlog",
+      "score": 0,
+      "status": "Research backlog",
+      "personas": [],
+      "strategy": {
+        "executive_summary": "",
+        "why_this_account": "",
+        "why_this_product": "",
+        "why_now": "",
+        "pain_hypothesis": ""
+      },
+      "intelligence": {
+        "signal_classification": "",
+        "observed_fact": "",
+        "economic_hypothesis": "",
+        "economic_lever": "",
+        "buyer_persona": "",
+        "buyer_objective": "",
+        "diagnostic_offer": "",
+        "offer_deliverable": "",
+        "qualification_threshold": "",
+        "timing_rationale": ""
+      },
+      "evidence": {
+        "references": [],
+        "primary_source": null,
+        "primary_quote": "",
+        "claims": [],
+        "quality": {}
+      },
+      "campaign": {
+        "emails": [],
+        "linkedin": [],
+        "cold_call": {},
+        "questions": [],
+        "objections": []
+      },
+      "gates": {
+        "account_researched": true,
+        "commercial_dossier_available": false,
+        "campaign_candidate": false,
+        "campaign_generated": false,
+        "campaign_schema_valid": false,
+        "financial_eligibility_verified": false,
+        "buyer_verified": false,
+        "claims_verified": false,
+        "human_approval": false,
+        "outreach_approved": false
+      },
+      "review_flags": [],
+      "validation_errors": [],
+      "outreach_approved": false
+    },
+    {
+      "ticker": "0533",
+      "company": "Goldlion Holdings",
+      "cluster": "spend",
+      "product": "ap",
+      "priority": "Explore opportunity",
+      "score": 20,
+      "status": "Draft review required",
+      "personas": [
+        "CFO",
+        "Financial Controller",
+        "Head of Accounts Payable",
+        "Procurement Director"
+      ],
+      "strategy": {
+        "executive_summary": "Targeting Goldlion Holdings to address potential inefficiencies in AP and expense management.",
+        "why_this_account": "Significant trade payable balances suggest high-volume invoice processing.",
+        "why_this_product": "Aspire's AP automation aligns with the need for multi-subsidiary reconciliation.",
+        "why_now": "Ongoing operational optimization.",
+        "pain_hypothesis": "Manual processing of trade payables across multiple subsidiaries in China Mainland may be inefficient."
+      },
+      "intelligence": {
+        "signal_classification": "ongoing_context",
+        "observed_fact": "Goldlion Holdings maintains significant trade payables in its current liabilities.",
+        "economic_hypothesis": "Manual reconciliation of trade payables across multiple subsidiaries may create operational friction.",
+        "economic_lever": "processing time",
+        "buyer_persona": "Financial Controller",
+        "buyer_objective": "Streamline AP workflows and improve visibility.",
+        "diagnostic_offer": "Workflow mapping",
+        "offer_deliverable": "A visual map of your current AP approval process compared to industry benchmarks.",
+        "qualification_threshold": "Verification of current AP software stack and volume.",
+        "timing_rationale": "No specific trigger; ongoing operational efficiency is a standard priority."
+      },
+      "evidence": {
+        "references": [
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0319/2026031900795.pdf"
+        ],
+        "primary_source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0319/2026031900795.pdf",
+        "primary_quote": "Current liabilities Trade payables 9 41,957",
+        "claims": [
+          {
+            "claim": "The company maintains trade payables, indicating a need for invoice processing.",
+            "quote": "Current liabilities Trade payables 9 41,957",
+            "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0319/2026031900795.pdf"
+          }
+        ],
+        "quality": {
+          "primary_quote_matched": true,
+          "distinct_email_bodies": true,
+          "distinct_touch_objectives": true,
+          "generic_opening_detected": false,
+          "registered_claims": 1,
+          "matched_claim_quotes": 1,
+          "source_records_detected": 13
+        }
+      },
+      "campaign": {
+        "emails": [
+          {
+            "day": 1,
+            "subject": "AP reconciliation at Goldlion Holdings",
+            "body": "Hi [First Name], I noticed Goldlion Holdings maintains a significant volume of trade payables in your recent filings. For many finance teams managing multiple subsidiaries, reconciling these invoices manually often becomes a bottleneck. How does your team currently manage the reconciliation of trade payables across your various regional subsidiaries? I am [Sender] from Aspire, and we help finance teams streamline these workflows. Would you be open to a brief exchange on how you handle these processes?"
+          },
+          {
+            "day": 4,
+            "subject": "Managing regional spend",
+            "body": "Hi [First Name], following up on my previous note regarding your AP processes. Beyond invoice management, we often see that high administrative and marketing expenses—like those reported by Goldlion—can be difficult to track across regional offices. How do you currently manage and approve employee expenditure for these activities? I would be interested to hear if you have found a way to centralize this visibility without adding administrative burden to your team."
+          },
+          {
+            "day": 8,
+            "subject": "Benchmarking your AP workflow",
+            "body": "Hi [First Name], I am reaching out to see if you would be interested in a diagnostic review of your current AP approval workflow. We offer a service where we help map out your existing process to identify potential areas for efficiency gains, conditional on our capabilities. It is a practical way to see how your current setup compares to industry standards. Would you be open to a short conversation to see if this might be useful for your team?"
+          },
+          {
+            "day": 14,
+            "subject": "Closing the loop",
+            "body": "Hi [First Name], I understand that reviewing new financial processes is a significant undertaking. I will step back for now, but I would welcome the chance to connect if your priorities shift toward optimizing AP or expense management later this year. If you have any questions about how Aspire supports finance teams in Hong Kong, please feel free to reach out. Best regards, [Sender]."
+          }
+        ],
+        "linkedin": [
+          {
+            "type": "connection",
+            "message": "Hi [First Name], I am exploring how finance teams at companies like Goldlion manage multi-subsidiary AP reconciliation. Would love to connect and share insights."
+          },
+          {
+            "type": "follow_up_1",
+            "message": "Thanks for connecting. I am curious, how does your team currently handle the reconciliation of trade payables across your regional entities?"
+          },
+          {
+            "type": "follow_up_2",
+            "message": "Hi [First Name], just checking in. Are you currently looking at ways to streamline your AP or expense approval workflows?"
+          }
+        ],
+        "cold_call": {
+          "opening": "Hi [First Name], I am [Sender] from Aspire. I am calling because I noticed your trade payable volumes and wanted to see how you are currently managing those reconciliations.",
+          "qualification_question": "What is your current process for handling invoice approvals across your subsidiaries?",
+          "meeting_ask": "Would you be open to a 10-minute chat to compare your current workflow against common industry benchmarks?"
+        },
+        "questions": [
+          "How does your finance team currently manage the reconciliation of trade payables across your various regional subsidiaries?",
+          "What is your current AP automation software stack?",
+          "How do you currently manage and approve employee expenditure for marketing and administrative activities across your regional offices?",
+          "Who is primarily responsible for the vendor selection process for your financial software?",
+          "Are there any upcoming initiatives to upgrade your financial systems this year?"
+        ],
+        "objections": [
+          {
+            "objection": "We are happy with our current process.",
+            "response": "That is fair. Many teams I speak with are comfortable until they see the time-cost of manual reconciliation. Would you be open to a quick benchmark to see if there is room for improvement?"
+          },
+          {
+            "objection": "We do not have the budget.",
+            "response": "I understand. My goal is not to sell a product today, but to offer a diagnostic view of your current workflow. There is no obligation to proceed."
+          },
+          {
+            "objection": "We are too busy.",
+            "response": "I appreciate the timing. Would it be better to reconnect in a few weeks, or is there a specific time that works for a brief introduction?"
+          }
+        ]
+      },
+      "gates": {
+        "account_researched": true,
+        "commercial_dossier_available": true,
+        "campaign_candidate": true,
+        "campaign_generated": true,
+        "campaign_schema_valid": true,
+        "financial_eligibility_verified": false,
+        "buyer_verified": false,
+        "claims_verified": false,
+        "human_approval": false,
+        "outreach_approved": false
+      },
+      "review_flags": [],
+      "validation_errors": [],
+      "outreach_approved": false
+    },
+    {
+      "ticker": "1362",
+      "company": "SiS Mobile Holdings",
+      "cluster": "fx",
+      "product": "ap",
+      "priority": "Explore opportunity",
+      "score": 20,
+      "status": "Draft review required",
+      "personas": [
+        "CFO",
+        "Financial Controller",
+        "Head of Accounts Payable",
+        "Procurement Director"
+      ],
+      "strategy": {
+        "executive_summary": "Targeting SiS Mobile Holdings to explore AP automation opportunities given their significant trade payable volume.",
+        "why_this_account": "The company operates in a high-turnover distribution sector with substantial trade payables.",
+        "why_this_product": "Aspire's AP automation can streamline invoice reconciliation for distribution businesses.",
+        "why_now": "No specific trigger; outreach is based on ongoing operational context.",
+        "pain_hypothesis": "Manual invoice reconciliation may create operational inefficiencies for the finance team."
+      },
+      "intelligence": {
+        "signal_classification": "ongoing_context",
+        "observed_fact": "SiS Mobile Holdings maintains trade payables of HK$25,498,000 with a 30-day credit period.",
+        "economic_hypothesis": "High-volume distribution businesses often face manual reconciliation bottlenecks when matching inventory receipts to supplier invoices, impacting processing time.",
+        "economic_lever": "processing time",
+        "buyer_persona": "Financial Controller",
+        "buyer_objective": "Improve efficiency in AP workflows.",
+        "diagnostic_offer": "Workflow mapping",
+        "offer_deliverable": "A review of one AP approval workflow to identify manual touchpoints.",
+        "qualification_threshold": "Verification of monthly invoice volume and current software stack.",
+        "timing_rationale": "No timely trigger exists; outreach is based on ongoing operational context."
+      },
+      "evidence": {
+        "references": [
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0827/2026082700514.pdf"
+        ],
+        "primary_source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0827/2026082700514.pdf",
+        "primary_quote": "Included in trade payables, other payables and accruals are trade payables of HK$25,498,000",
+        "claims": [
+          {
+            "claim": "The company manages trade payables of HK$25,498,000 as of 30 June 2026.",
+            "quote": "Included in trade payables, other payables and accruals are trade payables of HK$25,498,000",
+            "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0827/2026082700514.pdf"
+          }
+        ],
+        "quality": {
+          "primary_quote_matched": true,
+          "distinct_email_bodies": true,
+          "distinct_touch_objectives": true,
+          "generic_opening_detected": false,
+          "registered_claims": 1,
+          "matched_claim_quotes": 1,
+          "source_records_detected": 9
+        }
+      },
+      "campaign": {
+        "emails": [
+          {
+            "day": 1,
+            "subject": "AP workflow efficiency at SiS Mobile",
+            "body": "Hi [First Name], I noticed SiS Mobile manages over HK$25M in trade payables. In the distribution sector, keeping up with supplier invoice reconciliation can be a significant drain on finance team resources. How does your team currently handle the matching of supplier invoices against inventory receipts? I am [Sender] from Aspire, and I am interested in how you manage these workflows. Would you be open to a brief conversation about your current process?"
+          },
+          {
+            "day": 4,
+            "subject": "Re: AP workflow efficiency at SiS Mobile",
+            "body": "Hi [First Name], following up on my previous note. Beyond the manual effort of invoice matching, many finance leaders in distribution find that processing time for payments can fluctuate based on the volume of incoming supplier documentation. Are you finding that your current AP process scales effectively with your inventory turnover, or is it becoming a bottleneck for the team? I’d welcome your perspective on how you prioritize these operational tasks."
+          },
+          {
+            "day": 8,
+            "subject": "Diagnostic offer for your AP process",
+            "body": "Hi [First Name], I’m reaching out to see if you would be interested in a brief workflow diagnostic. We help finance teams map out their current AP approval process to identify where manual steps might be slowing down operations. It’s a low-friction way to see if your current setup is optimized for your scale. Would you be open to a 10-minute review of one of your existing AP workflows to see if there are opportunities for improvement?"
+          },
+          {
+            "day": 14,
+            "subject": "Checking in",
+            "body": "Hi [First Name], I’m sure your schedule is quite full. I’ll step back for now, but I’d still be interested in learning how you manage your AP reconciliation as your business continues to navigate the competitive consumer electronics market. If you’re open to a conversation in the future, please feel free to reach out. Best regards, [Sender]."
+          }
+        ],
+        "linkedin": [
+          {
+            "type": "connection",
+            "message": "Hi [First Name], I follow SiS Mobile's work in the HK consumer electronics space. I’m interested in how you manage AP workflows at your scale and would love to connect."
+          },
+          {
+            "type": "follow_up_1",
+            "message": "Thanks for connecting. I’m curious—how does your team handle the reconciliation of supplier invoices against inventory receipts?"
+          },
+          {
+            "type": "follow_up_2",
+            "message": "Hi [First Name], would you be open to a brief diagnostic of your AP approval workflow to see if there are ways to reduce manual processing time?"
+          }
+        ],
+        "cold_call": {
+          "opening": "Hi [First Name], this is [Sender] from Aspire. I’m calling because I’ve been researching how distribution companies like SiS Mobile handle their trade payables.",
+          "qualification_question": "How does your finance team currently manage the reconciliation of supplier invoices against inventory receipts?",
+          "meeting_ask": "Would you be open to a brief review of your current AP workflow to see if there are opportunities to reduce manual processing time?"
+        },
+        "questions": [
+          "How does your finance team currently handle the reconciliation of supplier invoices against inventory receipts?",
+          "What is your current AP automation software stack?",
+          "What is your approximate volume of monthly supplier invoices?",
+          "Who is primarily responsible for the approval of supplier payments?",
+          "Are you currently evaluating any changes to your finance systems in the next six months?"
+        ],
+        "objections": [
+          {
+            "objection": "We are happy with our current process.",
+            "response": "That’s fair. Many teams I speak with are comfortable until they see how much time is spent on manual reconciliation. Would you be open to a quick diagnostic to benchmark your current process?"
+          },
+          {
+            "objection": "We don't have time for a call.",
+            "response": "I understand. Would you prefer to share a few details via email, or should I reach back out at a more convenient time next quarter?"
+          },
+          {
+            "objection": "We use our bank for everything.",
+            "response": "Many companies do. We often complement banking services by automating the specific workflows that banks don't cover, like invoice matching. Would you be open to seeing how that works?"
+          }
+        ]
+      },
+      "gates": {
+        "account_researched": true,
+        "commercial_dossier_available": true,
+        "campaign_candidate": true,
+        "campaign_generated": true,
+        "campaign_schema_valid": true,
+        "financial_eligibility_verified": false,
+        "buyer_verified": false,
+        "claims_verified": false,
+        "human_approval": false,
+        "outreach_approved": false
+      },
+      "review_flags": [],
+      "validation_errors": [],
+      "outreach_approved": false
+    }
+  ]
+}
